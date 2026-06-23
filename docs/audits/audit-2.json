@@ -1,0 +1,362 @@
+[
+  {
+    "id": "tcs-research-physical-sciences",
+    "name": "TCS Research (Physical Sciences)",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Peer-reviewed generative-ML paper: 'Molecule Generation and Optimization for Efficient Fragrance Creation,' Ind. Eng. Chem. Res. 2024 (graph + generative NNs for olfaction): https://pubs.acs.org/doi/10.1021/acs.iecr.4c00650",
+      "'Classification of Tastants: A Deep Learning Based Approach' (ChemRxiv 2022): https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2022-rs6x3-v2",
+      "'Predictive Machine Learning Models for Olfaction' Springer protocol: https://link.springer.com/protocol/10.1007/978-1-0716-4466-9_4",
+      "Digital Skin Twin is multiscale physics simulation marketed adjacent to AI, not ML: https://www.tcs.com/what-we-do/research/article/digital-skin-twin-for-insilico-testing-of-pharma-products",
+      "Lead scientist Beena Rai (h-index 40, ~6,280 citations) has a citation core dominated by classical MD/DFT (corrosion inhibitors, protein adsorption); ML is a recent, narrower branch: https://scholar.google.com/citations?user=gdYjzq4AAAAJ"
+    ],
+    "claimsVsReality": "The 'AI/ML + molecular simulation' framing is accurate, but the center of mass is classical DFT/MD with ML bolted on more recently. The genuinely AI work (olfaction/taste/fragrance generative models) is real and published but narrow; the digital-twin work is physics simulation, not AI.",
+    "recommendedAmbition": {
+      "score": 62,
+      "novelty": 55,
+      "scientificDepth": 70,
+      "scale": 60,
+      "rationale": "Real peer-reviewed applied-ML papers in solid venues plus deep classical-simulation credibility, but ML output is domain-narrow (taste/smell/fragrance) with no foundation models or benchmark leadership; much of the 'AI' portfolio is simulation dressed adjacent to AI."
+    },
+    "correctedDescription": "TCS's Pune physical-sciences group with deep classical molecular-simulation (DFT/MD) expertise and a growing, genuinely published applied-ML stream (generative/predictive models for olfaction, taste and fragrance molecules) plus multiscale digital twins for pharma/cosmetics.",
+    "verdict": "demote",
+    "sources": [
+      "https://pubs.acs.org/doi/10.1021/acs.iecr.4c00650",
+      "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2022-rs6x3-v2",
+      "https://link.springer.com/protocol/10.1007/978-1-0716-4466-9_4",
+      "https://www.tcs.com/what-we-do/research/article/digital-skin-twin-for-insilico-testing-of-pharma-products",
+      "https://scholar.google.com/citations?user=gdYjzq4AAAAJ"
+    ]
+  },
+  {
+    "id": "qpiai",
+    "name": "QpiAI",
+    "usesAI": "applied",
+    "evidenceQuality": "weak",
+    "evidence": [
+      "Hardware is real: QpiAI-Indus, a 25-qubit superconducting full-stack quantum computer launched April 2025, backed by India's National Quantum Mission and a $32M Series A: https://en.wikipedia.org/wiki/QpiAI-Indus and https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle/",
+      "64-qubit 'Kaveri' processor and a real-time QEC decoder reported via trade press, NOT peer-reviewed: https://quantumcomputingreport.com/qpiai-implements-high-speed-hardware-decoder-for-64-qubit-kaveri-processor/",
+      "QpiAI-Pharma / QpiAI-Matter product pages are marketing-only with no named models, benchmarks, or case studies: https://www.qpiai.tech/products/qpiai-matter",
+      "The one relevant arXiv paper 'Quantum-Aware Generative AI for Materials Discovery' (2512.12288) was WITHDRAWN over authorship issues and shows no QpiAI affiliation; it is classical diffusion+equivariant-NN, not quantum: https://arxiv.org/abs/2512.12288",
+      "No peer-reviewed quantum-advantage demonstration and no validated drug/materials result attributable to QpiAI-Pharma/Matter found."
+    ],
+    "claimsVsReality": "The quantum hardware program is genuinely being built and is a real national milestone, though performance figures are company-reported and not independently peer-reviewed. The headline 'AI + quantum simulation for drug/materials discovery' (QpiAI-Pharma/Matter) is essentially marketing with no published technical output, named models, or benchmarks.",
+    "recommendedAmbition": {
+      "score": 52,
+      "novelty": 60,
+      "scientificDepth": 45,
+      "scale": 55,
+      "rationale": "Real, ambitious full-stack quantum hardware with national backing earns credit for engineering scale and novelty, but the specific AI-for-science claims are unsubstantiated marketing: no peer-reviewed results, no named models, no benchmarks, and self-reported (un-validated) hardware metrics."
+    },
+    "correctedDescription": "Bangalore quantum-computing startup building real full-stack superconducting QPUs (25-qubit Indus, 64-qubit Kaveri) under India's National Quantum Mission; its AI/quantum drug- and materials-discovery products (QpiAI-Pharma/Matter) remain marketing-stage with no published validation.",
+    "verdict": "demote",
+    "sources": [
+      "https://en.wikipedia.org/wiki/QpiAI-Indus",
+      "https://techcrunch.com/2025/07/16/india-eyes-global-quantum-computer-push-and-qpiai-is-its-chosen-vehicle/",
+      "https://quantumcomputingreport.com/qpiai-implements-high-speed-hardware-decoder-for-64-qubit-kaveri-processor/",
+      "https://www.qpiai.tech/products/qpiai-matter",
+      "https://arxiv.org/abs/2512.12288"
+    ]
+  },
+  {
+    "id": "polymerize",
+    "name": "Polymerize",
+    "usesAI": "applied",
+    "evidenceQuality": "weak",
+    "evidence": [
+      "No Polymerize-authored papers, preprints, or patents found; founder searches returned only third-party academic polymer-informatics work: https://tracxn.com/d/companies/polymerize/__oOxXN5F_g7hikuJa5cmEFyUH8N_cLgyYJU5YGfBKBmA",
+      "Website claims '35+ domain-guided models' with zero technical specifics, no named architectures, no benchmarks, no accuracy metrics, no published validation: https://polymerize.io/",
+      "Marketing metrics ('65% faster scale-up', '50% fewer failed experiments') have no methodology or controls: https://polymerize.io/",
+      "Product is a collaborative R&D data-management SaaS with AI formulation recommendations; value is data infrastructure + workflow, not novel ML: https://polymerize.io/company-pages/about",
+      "Real customers exist (Meraxis partnership; ~$5.4M Series A from Elevation Capital), so commercial traction is genuine, but funding is not technical depth: https://www.meraxis-group.com/en/company/news-press/meraxis-partners-with-ai-start-up-polymerize"
+    ],
+    "claimsVsReality": "'AI-native materials-informatics' overstates a workflow/data-management SaaS with a conventional applied-ML layer. The company publishes no models, papers, or benchmarks; strong evidence it is a competent data-management/recommendation product, not an ML-research organization.",
+    "recommendedAmbition": {
+      "score": 38,
+      "novelty": 30,
+      "scientificDepth": 32,
+      "scale": 50,
+      "rationale": "No published ML, no named models, no benchmarks, no patents - only marketing claims over a workflow SaaS. The underlying methods are commodity and well-documented in third-party literature, not Polymerize's own R&D."
+    },
+    "correctedDescription": "Singapore/Pune materials-informatics SaaS providing R&D data management plus applied-ML formulation recommendations and property prediction for chemical/polymer companies; commercially active but with no published models, benchmarks, or original ML research.",
+    "verdict": "drop",
+    "sources": [
+      "https://tracxn.com/d/companies/polymerize/__oOxXN5F_g7hikuJa5cmEFyUH8N_cLgyYJU5YGfBKBmA",
+      "https://polymerize.io/",
+      "https://polymerize.io/company-pages/about",
+      "https://www.meraxis-group.com/en/company/news-press/meraxis-partners-with-ai-start-up-polymerize",
+      "https://www.entrepreneur.com/en-in/news-and-trends/polymerize-raises-42-million-in-series-a-funding-round/428230"
+    ]
+  },
+  {
+    "id": "iisc-anant-materials",
+    "name": "IISc Materials Theory & Simulations Group (Project aNANt)",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Well-cited applied-ML paper: 'Machine-learning-assisted accurate band gap predictions of functionalized MXene,' Chem. Mater. (2018), ~442 citations: https://scholar.google.com/citations?user=8CZtdDkAAAAJ",
+      "'Leveraging Large-scale Computational Database and Deep Learning for Accurate Prediction of Material Properties,' arXiv:2112.14429 (deep transfer learning on their database): https://arxiv.org/pdf/2112.14429",
+      "aNANt is a real, live open-access DFT database (~25,000 MXenes plus topological/thermoelectric datasets) at http://anant.mrc.iisc.ac.in/ - functions as a DFT property repository that enables ML rather than a released ML model/benchmark",
+      "PI Abhishek Singh metrics are strong but DFT-dominated: ~15,962 citations, h-index 66; only one of the top-10 papers is ML (rest are DFT/condensed-matter): https://scholar.google.com/citations?user=8CZtdDkAAAAJ",
+      "IISc coverage of interpretable-ML-for-materials work: https://iisc.ac.in/interpreting-black-box-machine-learning-to-guide-materials-discovery/"
+    ],
+    "claimsVsReality": "The 'DFT+ML' framing is accurate but ML is a productive sub-thrust layered on a fundamentally DFT/first-principles group, not the core method. aNANt is genuinely real and sizable, but its value is as a curated DFT database that enables ML, not as released ML models/benchmarks.",
+    "recommendedAmbition": {
+      "score": 58,
+      "novelty": 50,
+      "scientificDepth": 72,
+      "scale": 60,
+      "rationale": "High scientific depth and a real, large open database with a genuinely well-cited applied-ML paper, but the ML is descriptor/property-prediction layered on DFT, not novel methodology or released foundation models. Solid applied work, limited methodological novelty."
+    },
+    "correctedDescription": "DFT/first-principles materials-theory group (2D materials, thermoelectrics, catalysts) that maintains the real open-access aNANt database (~25k MXenes) and applies standard ML (band-gap/property prediction, transfer learning) on top of it; ML is a sub-thrust, not the core.",
+    "verdict": "demote",
+    "sources": [
+      "https://scholar.google.com/citations?user=8CZtdDkAAAAJ",
+      "https://anant.mrc.iisc.ac.in/",
+      "https://mrc.iisc.ac.in/abhishek-singh/",
+      "https://arxiv.org/pdf/2112.14429",
+      "https://iisc.ac.in/interpreting-black-box-machine-learning-to-guide-materials-discovery/"
+    ]
+  },
+  {
+    "id": "iitd-m3rg",
+    "name": "M3RG Group, IIT Delhi (Prof. N. M. Anoop Krishnan)",
+    "usesAI": "core",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "MatSciBERT: real, published, released. npj Computational Materials (2022), ~427 citations; weights on HuggingFace (m3rg-iitd/matscibert) and GitHub: https://www.nature.com/articles/s41524-022-00784-w and https://huggingface.co/m3rg-iitd/matscibert",
+      "LLaMat foundation-model family (7B/8B, continued-pretrained on ~30B tokens), 'Foundational Large Language Models for Materials Research,' arXiv:2412.09560, published in Nature Machine Intelligence (2026); weights released: https://arxiv.org/abs/2412.09560 and https://huggingface.co/collections/m3rg-iitd/llamat",
+      "AILA: 'Autonomous Microscopy Experiments through Large Language Model Agents,' arXiv:2501.10385, with AFMBench evaluation suite: https://arxiv.org/abs/2501.10385",
+      "Perspective 'Enabling large language models for real-world materials discovery,' Nature Machine Intelligence (2025), ~145 citations: https://scholar.google.com/citations?user=fGnjHcEAAAAJ",
+      "PI metrics consistent with a genuine AI4Science leader: ~5,764 citations, h-index 45, with AI/LLM papers among the top-cited"
+    ],
+    "claimsVsReality": "Claims fully check out. All three named systems (MatSciBERT, LLaMat, AILA) are real, peer-reviewed in top venues (npj Comput. Mater., Nature Machine Intelligence), with publicly released weights/code. This is genuine core AI R&D - domain foundation models and agentic science - not DFT dressed up as AI.",
+    "recommendedAmbition": {
+      "score": 84,
+      "novelty": 82,
+      "scientificDepth": 80,
+      "scale": 78,
+      "rationale": "Multiple released, peer-reviewed materials foundation models (MatSciBERT widely cited; LLaMat in Nature Machine Intelligence with open weights) plus an agentic-lab framework. Hard-evidence-defensible and internationally visible. Just below the 85+ tier because LLaMat is continued-pretraining of LLaMA rather than a from-scratch frontier method and external adoption is solid but not yet large-scale."
+    },
+    "correctedDescription": "AI4Science group building and openly releasing materials-domain foundation models - MatSciBERT (npj Comput. Mater.) and the LLaMat LLM family (Nature Machine Intelligence, open weights) - plus the AILA agentic-microscopy framework and ML force fields.",
+    "verdict": "keep",
+    "sources": [
+      "https://www.nature.com/articles/s41524-022-00784-w",
+      "https://huggingface.co/m3rg-iitd/matscibert",
+      "https://arxiv.org/abs/2412.09560",
+      "https://huggingface.co/collections/m3rg-iitd/llamat",
+      "https://arxiv.org/abs/2501.10385",
+      "https://scholar.google.com/citations?user=fGnjHcEAAAAJ"
+    ]
+  },
+  {
+    "id": "iitm-cammd",
+    "name": "Centre for Atomistic Modelling and Materials Designing (CAMMD), IIT Madras",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Centre led by Prof. B. R. K. Nanda, a DFT/quantum-many-body condensed-matter physicist; founded 2022, IoE Phase-II funded, ~7 faculty: https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-ms-new-centre-study-properties-matter-develop-new",
+      "Stated method mix leads with quantum many-body theory and DFT, with AI/ML as an integrated accelerator rather than the core identity: https://cammd.iitm.ac.in/",
+      "Concrete ML via member Prof. Rohit Batra: 'Active Learning Guided Computational Discovery of 2D Materials with Large Spin Hall Conductivity,' arXiv:2512.21077 (active learning over DFT): https://arxiv.org/abs/2512.21077",
+      "Batra's broader record (polymer informatics, copolymer multi-task DNNs) is real ML but largely predates/sits alongside CAMMD rather than being a CAMMD-branded program: https://scholar.google.com/citations?user=HYOLn6IAAAAJ",
+      "No released CAMMD-branded ML model, dataset, or benchmark found; the battery-materials database is in development."
+    ],
+    "claimsVsReality": "'Atomistic simulation + AI/ML' is partly accurate, but the balance is mostly conventional DFT/quantum many-body simulation, with genuine ML concentrated in one corner (Batra's active-learning/informatics work). AI is a real but minority thrust, and CAMMD has released no named AI models/datasets.",
+    "recommendedAmbition": {
+      "score": 48,
+      "novelty": 45,
+      "scientificDepth": 65,
+      "scale": 50,
+      "rationale": "Strong atomistic/DFT depth and at least one genuine ML practitioner producing real active-learning/informatics work, but AI is a small corner of a DFT-led centre, with no released CAMMD-branded models/datasets and a young (2022) track record. Mostly applied/integration ML."
+    },
+    "correctedDescription": "DFT/quantum-many-body atomistic-modelling Centre of Excellence (IoE-funded, led by B. R. K. Nanda) where ML is an integrated accelerator - chiefly via Rohit Batra's active-learning and materials-informatics work - rather than the core thrust; no released CAMMD-branded AI models or datasets yet.",
+    "verdict": "demote",
+    "sources": [
+      "https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-ms-new-centre-study-properties-matter-develop-new",
+      "https://cammd.iitm.ac.in/",
+      "https://arxiv.org/abs/2512.21077",
+      "https://scholar.google.com/citations?user=HYOLn6IAAAAJ"
+    ]
+  },
+  {
+    "id": "tifrh-moldis",
+    "name": "MolDis Group, TIFR Hyderabad (Prof. Raghunathan Ramakrishnan)",
+    "usesAI": "core",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "QM9 authorship confirmed: Ramakrishnan is first author of 'Quantum chemistry structures and properties of 134 kilo molecules,' Scientific Data 1, 140022 (2014), ~3,095 citations: https://springernature.figshare.com/collections/Quantum_chemistry_structures_and_properties_of_134_kilo_molecules/978904",
+      "Delta-ML authorship confirmed: first author of 'Big Data Meets Quantum Chemistry Approximations: The Delta-Machine Learning Approach,' JCTC 2015, arXiv:1503.04987, ~1,132 citations: https://arxiv.org/abs/1503.04987",
+      "Citation profile: ~7,218 total citations, h-index 19, plus other foundational 2015 ML-for-chemistry papers (1,030 / 382 / 280 cites): https://scholar.google.co.in/citations?user=jSCGozoAAAAJ",
+      "Recent (independent-group) output is continuing but smaller-scale: 'Chemical Space-Informed ML Models for X-ray Photoelectron Spectra,' arXiv:2405.20033 / Mach. Learn.: Sci. Technol. (2024), KRR on their bigQM7w dataset: https://arxiv.org/abs/2405.20033",
+      "Datasets/code released: bigQM7w (12,880 molecules) and the pymoldis suite on GitHub: https://github.com/moldis-group/pymoldis"
+    ],
+    "claimsVsReality": "Headline claims are TRUE and verifiable - Ramakrishnan genuinely co-created QM9 and delta-ML, two of the most-cited foundations of ML for quantum chemistry. But that field-defining work is from 2014-15 during his postdoc; the independent TIFR group's 2020-2026 output is competent and continuing (KRR on bespoke datasets, spectra prediction) yet incremental rather than frontier.",
+    "recommendedAmbition": {
+      "score": 74,
+      "novelty": 72,
+      "scientificDepth": 80,
+      "scale": 55,
+      "rationale": "Hard-evidence-defensible original ML methodology (co-author of QM9 and delta-ML, ~7,200 citations); genuine ML R&D, not HPC dressed up. Scored below 80 because the field-defining work predates the independent group and recent output is solid/specialist-incremental, with modest scale (small group, kilo-scale curated datasets, no large foundation models)."
+    },
+    "correctedDescription": "ML-for-quantum-chemistry group led by Raghunathan Ramakrishnan, co-creator of the widely-used QM9 benchmark and the delta-machine-learning method (2014-15); continues producing curated quantum-chemistry datasets (bigQM7w) and kernel/ML models for molecular property and spectra prediction.",
+    "verdict": "keep",
+    "sources": [
+      "https://springernature.figshare.com/collections/Quantum_chemistry_structures_and_properties_of_134_kilo_molecules/978904",
+      "https://arxiv.org/abs/1503.04987",
+      "https://scholar.google.co.in/citations?user=jSCGozoAAAAJ",
+      "https://arxiv.org/abs/2405.20033",
+      "https://github.com/moldis-group/pymoldis"
+    ]
+  },
+  {
+    "id": "csir-4pi",
+    "name": "CSIR Fourth Paradigm Institute (CSIR-4PI)",
+    "usesAI": "marginal",
+    "evidenceQuality": "weak",
+    "evidence": [
+      "Institutional identity is an HPC facility, not an ML lab: flagship is the CHAMP supercomputing facility, with recent tenders for 'Augmentation of CHAMP Supercomputing Facility': https://csir4pi.res.in/index.php/tenders/301-tender-reference-no-4pi-pur-2k23-166",
+      "Director Dr. Sridevi Jade's own research is GPS/GNSS crustal-deformation and seismic strain geophysics, not ML (e.g. Int. J. Earth Sci. 2021): https://link.springer.com/article/10.1007/s00531-021-02023-x",
+      "'AI' appears mainly as branding/coordination: CSIR-4PI is the nodal lab for the CLAIM (CSIR League for AI-based Industrial Manifestation) initiative, an organizational role atop a supercomputer center: https://www.csir.res.in/en/achievements/csir-fourth-paradigm-institute-csir-4pi",
+      "Prominent ML-for-climate papers commonly associated with Bangalore are NOT theirs - the Bay-of-Bengal DL bias-correction work is IISc QUEST Lab, and the 2024 AI monsoon-rainfall paper is IIT Delhi/IIIT-Delhi/MIT/JAMSTEC: https://link.springer.com/article/10.1007/s00382-026-08063-w",
+      "Mandate language is HPC/simulation-heavy (HPC, ocean/carbon-cycle modeling, multiscale simulation, solid-earth modeling); no frontier ML paper firmly attributable to CSIR-4PI authorship surfaced: https://csir4pi.res.in/"
+    ],
+    "claimsVsReality": "The 'institute of excellence in big data and AI' label overstates reality: CSIR-4PI is primarily a national HPC/supercomputing facility (CHAMP) and a computational geoscience/climate-simulation lab whose own flagship research (GPS geodesy, seismic strain, ocean/climate modeling) is physics- and simulation-driven, not ML. AI is largely branding plus a multi-lab coordination role.",
+    "recommendedAmbition": {
+      "score": 42,
+      "novelty": 35,
+      "scientificDepth": 55,
+      "scale": 70,
+      "rationale": "Genuine large-scale computational infrastructure (multi-petaflop CHAMP) and credible computational geoscience, so not 'none', but AI/ML is marginal to its authored output and serves mostly as branding plus a coordination role. No defensible evidence of original in-house frontier ML models/datasets; high scale reflects the supercomputer, not ML novelty."
+    },
+    "correctedDescription": "National HPC/supercomputing facility (CHAMP) and computational-geoscience institute (climate, ocean, carbon-cycle, seismic/GNSS deformation modeling); primarily simulation- and physics-driven with HPC service delivery, where AI/ML is a peripheral and coordination-level activity (CLAIM) rather than a core research output.",
+    "verdict": "demote",
+    "sources": [
+      "https://csir4pi.res.in/",
+      "https://csir4pi.res.in/index.php/tenders/301-tender-reference-no-4pi-pur-2k23-166",
+      "https://www.csir.res.in/en/achievements/csir-fourth-paradigm-institute-csir-4pi",
+      "https://link.springer.com/article/10.1007/s00531-021-02023-x",
+      "https://link.springer.com/article/10.1007/s00382-026-08063-w"
+    ]
+  },
+  {
+    "id": "iucaa",
+    "name": "Inter-University Centre for Astronomy and Astrophysics (IUCAA)",
+    "usesAI": "applied",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "MLStat: Jadhav, Mukund, Gadre, Mitra, Mitra (IUCAA), 'Improving significance of binary black hole mergers using deep learning: Confirmation of GW151216,' Phys. Rev. D 104, 064051 (2021) - a peer-reviewed ML ranking statistic: https://journals.aps.org/prd/abstract/10.1103/PhysRevD.104.064051",
+      "'Towards a robust and reliable deep learning approach for detection of compact binary mergers,' Mach. Learn.: Sci. Technol. (2023), VAE-based data-purity metric: https://iopscience.iop.org/article/10.1088/2632-2153/ad0938",
+      "SiGMa-Net: CNN distinguishing BBH signals from blip glitches, computed on the Sarathi cluster: https://arxiv.org/abs/2202.08671",
+      "Supernova GW + ML in MNRAS (2023, 2024), but lead author is primarily Nazarbayev University; IUCAA's role is secondary: https://academic.oup.com/mnras/article/520/2/2473/6989850",
+      "Caveat: the 'fast parameter estimation' thread (Pathak, Roy, Sengupta) uses radial-basis-function meshfree interpolation, NOT ML, and should not be counted as AI: https://arxiv.org/abs/2508.04172"
+    ],
+    "claimsVsReality": "The ML-for-GW claims are largely accurate and backed by real PRD/MLST papers from IUCAA-affiliated authors (the Jadhav/Mitra group). But ML is a small thread within a broad classical astronomy/cosmology/GW institute, the most active ML researcher (Jadhav) has moved to Swinburne/OzGrav, and one stated 'AI' item (fast PE) is numerical methods, not ML.",
+    "recommendedAmbition": {
+      "score": 58,
+      "novelty": 55,
+      "scientificDepth": 62,
+      "scale": 45,
+      "rationale": "Solid, partly original GW-ML with peer-reviewed output in PRD and a dedicated ML venue, real released artifacts (MLStat, SiGMa-Net) and a genuine compute cluster, but incremental on established CNN/VAE/transfer-learning techniques rather than frontier work, small relative to the institute, with key personnel departed and one headline 'AI' thread that is not actually ML."
+    },
+    "correctedDescription": "Broad astronomy/cosmology/gravitational-wave institute where a small GW group has produced genuine peer-reviewed ML-for-GW work (MLStat deep-learning ranking statistic, SiGMa-Net glitch/BBH CNN classifiers) on its Sarathi LIGO-India cluster; ML is a real but minor thread, not a central institutional thrust.",
+    "verdict": "demote",
+    "sources": [
+      "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.104.064051",
+      "https://iopscience.iop.org/article/10.1088/2632-2153/ad0938",
+      "https://arxiv.org/abs/2202.08671",
+      "https://academic.oup.com/mnras/article/520/2/2473/6989850",
+      "https://arxiv.org/abs/2508.04172"
+    ]
+  },
+  {
+    "id": "ncra-tifr",
+    "name": "National Centre for Radio Astrophysics (NCRA-TIFR)",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "SPOTLIGHT is a real, funded, GPU-heavy survey instrument (petaFLOPS backend, 60 Rudra servers, 90 NVIDIA A100s, 2 PB storage): https://spotlight.ncra.tifr.res.in/overview and https://github.com/nsmspotlight",
+      "The AI/ML candidate optimiser exists but is at conference/commissioning stage, not a peer-reviewed deployed pipeline: 'FRB candidate optimizer for SPOTLIGHT,' AP-RASC/URSI 2025: https://ieeexplore.ieee.org/abstract/document/11185500/",
+      "The mature DL FRB classifier they rely on (FETCH) was developed at West Virginia University, not NCRA; NCRA integrates rather than originates it: https://academic.oup.com/mnras/article/497/2/1661/5863960",
+      "Pulscan (binary pulsar detection) is a GPU unmatched-filter signal-processing method, not deep learning: https://arxiv.org/abs/2406.15186",
+      "No NCRA-originated peer-reviewed DL pipeline for RFI mitigation found; the well-known RFI-CNN papers (Akeret et al.) are ETH Zurich, so the stated ML RFI mitigation appears aspirational."
+    ],
+    "claimsVsReality": "SPOTLIGHT is a real, funded, GPU-heavy instrument and an ML candidate optimiser is genuinely under development and being demoed (2024-2025). But the AI component is at commissioning stage rather than a published validated pipeline; the mature DL classifiers used (FETCH) and pulsar-search methods (Pulscan) are external or non-ML. NCRA is fundamentally a world-class telescope operator for which AI is an emerging enabler.",
+    "recommendedAmbition": {
+      "score": 46,
+      "novelty": 42,
+      "scientificDepth": 45,
+      "scale": 60,
+      "rationale": "Impressive real-time HPC/data scale (petaFLOPS, 90 A100s) earns a high scale score, and an ML candidate optimiser is real and in commissioning, but on hard evidence the AI is integration/adaptation of existing tools (FETCH, standard classifiers) plus early conference-stage work, with no NCRA-led peer-reviewed DL pipeline or novel method yet."
+    },
+    "correctedDescription": "Operates the GMRT and is primarily a radio-telescope facility; its SPOTLIGHT commensal FRB/pulsar survey is a real GPU-petaFLOPS instrument with an ML-based candidate optimiser in commissioning (2024-2025), but the deep-learning component is largely integration of external tools (e.g. FETCH) and early-stage R&D rather than a published, NCRA-originated, deployed DL pipeline.",
+    "verdict": "demote",
+    "sources": [
+      "https://spotlight.ncra.tifr.res.in/overview",
+      "https://github.com/nsmspotlight",
+      "https://ieeexplore.ieee.org/abstract/document/11185500/",
+      "https://academic.oup.com/mnras/article/497/2/1661/5863960",
+      "https://arxiv.org/abs/2406.15186"
+    ]
+  },
+  {
+    "id": "wadhwani-ai",
+    "name": "Wadhwani AI (Wadhwani Institute for Artificial Intelligence)",
+    "usesAI": "core",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "KDD 2020 (peer-reviewed): 'Pest Management in Cotton Farms: An AI-System Case Study from the Global South' - DL pest-trap image recognition with 98% model compression for on-device deployment: https://dl.acm.org/doi/abs/10.1145/3394486.3403363",
+      "CVPR 2024 (CVPM Workshop): 'NurtureNet: A Multi-Task Video-Based Approach for Newborn Anthropometry': https://www.wadhwaniai.org/publication-category/research-papers/",
+      "ISBI 2025: 'Generalized Cross-Domain Multi-Label Few-Shot Learning for Chest X-Rays' - a genuine ML methods contribution at a biomedical-imaging venue",
+      "Named deployments: TB partnership with India's Central TB Division (cough-acoustic model, Line Probe Assay CV); pest management to hundreds of thousands of cotton farmers: https://www.wadhwaniai.org/programs/tuberculosis/",
+      "Domain check: no neuroscience/brain/EEG work found - the 'neuroscience' domain tag is unsupported; actual domains are agriculture and public health."
+    ],
+    "claimsVsReality": "Genuinely AI-core with credible peer-reviewed output (KDD, CVPR-W, ISBI, PNAS) and large-scale deployments, but this is firmly AI-for-development/social-good deployment, not AI-for-scientific-discovery, with limited methodological novelty. The 'neuroscience' domain tag is an error.",
+    "recommendedAmbition": {
+      "score": 62,
+      "novelty": 55,
+      "scientificDepth": 50,
+      "scale": 85,
+      "rationale": "Real peer-reviewed output and large-scale, technically credible deployments, but the work is applied ML for social good with limited methodological novelty and no fundamental scientific discovery. Scale is genuinely strong; scientific depth is modest."
+    },
+    "correctedDescription": "Nonprofit applied-AI lab building and deploying production ML systems for development and public-health problems in India (cotton pest management, TB screening, maternal/child health, chest-X-ray triage); peer-reviewed at applied venues - AI-for-development/social-good deployment rather than AI-for-scientific-discovery, and the 'neuroscience' domain is inaccurate.",
+    "verdict": "demote",
+    "sources": [
+      "https://dl.acm.org/doi/abs/10.1145/3394486.3403363",
+      "https://www.wadhwaniai.org/publication-category/research-papers/",
+      "https://www.wadhwaniai.org/programs/tuberculosis/",
+      "https://spectrum.ieee.org/tuberculosis"
+    ]
+  },
+  {
+    "id": "artpark-iisc",
+    "name": "ARTPARK (AI & Robotics Technology Park) at IISc",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Project Vaani is its strongest first-party asset: an open multimodal Indian-languages speech dataset (~31,255 hours, 156K speakers, 106 languages), arXiv 'VAANI: Capturing the language landscape for an inclusive digital India': https://arxiv.org/html/2603.28714v1 and https://huggingface.co/datasets/ARTPARK-IISc/Vaani",
+      "~18 models released on HuggingFace (Whisper-large-v3 fine-tunes for Hindi/Kannada/Telugu/Odia, FastConformer ASR, Vaani language-ID) - fine-tunes on their data, not novel architectures: https://huggingface.co/ARTPARK-IISc",
+      "Self-described identity is an ecosystem-builder: startup incubation + translational funding across TRL 0-6+, four pillars (mentorship, networks, capital, infrastructure): https://www.artpark.in/about-us",
+      "Robotics is mostly partner-led: the 'Asha' assistive robot is a TCS Research + Hanson Robotics + IISc collaboration that ARTPARK convenes/funds rather than authors: https://kernel.iisc.ac.in/artpark-innovation-at-play/",
+      "Domain check: 'neuroscience' is inaccurate - the IISc brain-research work belongs to a separate group (brain-computation.iisc.ac.in), not ARTPARK: https://brain-computation.iisc.ac.in/"
+    ],
+    "claimsVsReality": "ARTPARK is primarily a translational-funding body / startup incubator / technology park, not a first-party AI-for-science research producer. Its one genuinely strong original output (Project Vaani) is applied speech/language technology for digital inclusion, not scientific discovery; the 'neuroscience' tag is wrong and most robotics is incubated/partner-led.",
+    "recommendedAmbition": {
+      "score": 48,
+      "novelty": 45,
+      "scientificDepth": 40,
+      "scale": 70,
+      "rationale": "Project Vaani is a large, valuable open dataset with real ASR model releases and arXiv papers, but ARTPARK's institutional role is ecosystem-building/incubation/translational funding, and the AI work is applied speech tech (fine-tunes, benchmarks) rather than novel methods or scientific discovery; robotics is largely partner-led, and there is no own neuroscience."
+    },
+    "correctedDescription": "DST/Karnataka-funded nonprofit innovation hub at IISc that incubates AI and robotics startups and funds translational/mission-mode projects (TRL 0-6+); its main first-party AI output is Project Vaani, a large open Indian-languages speech dataset and ASR model releases - applied language tech and ecosystem-building, not first-party AI-for-scientific-discovery, with the 'neuroscience' domain belonging to a separate IISc group.",
+    "verdict": "demote",
+    "sources": [
+      "https://arxiv.org/html/2603.28714v1",
+      "https://huggingface.co/ARTPARK-IISc",
+      "https://huggingface.co/datasets/ARTPARK-IISc/Vaani",
+      "https://www.artpark.in/about-us",
+      "https://kernel.iisc.ac.in/artpark-innovation-at-play/",
+      "https://brain-computation.iisc.ac.in/"
+    ]
+  }
+]

@@ -1,0 +1,353 @@
+[
+  {
+    "id": "aganitha",
+    "name": "Aganitha Cognitive Solutions",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Two Aganitha-affiliated preprints, both applied: AAV9 capsid fitness optimization with a protein-language-model method ('AutoMaxProFit'), validated only in-silico via MD - https://www.biorxiv.org/content/10.1101/2024.12.06.627153v1.full",
+      "'EyeCue', a vision-language agent narrating MD trajectories, authored from eyecue@aganitha.ai - https://chemrxiv.org/doi/full/10.26434/chemrxiv.15001639/v1",
+      "Business model is explicitly services/consulting where the CLIENT keeps the IP; company states 'We are not a biotech company' - https://www.aganitha.ai/company/engagement-models/",
+      "No patents found; GitHub org has only a static-HTML repo, no ML model code or weights - https://github.com/aganitha",
+      "~82 employees, ~Rs 10.6 Cr (~$1.3M) revenue, no VC rounds (only a 2023 grant) - https://tracxn.com/d/companies/aganitha/__gslTaGj3_fYLwRA2JRoL171w-FlR85q9Y7Q0o-TlC8A",
+      "Disambiguation: 'QuantaMind MD' (bioRxiv 2025) belongs to MoleculeMind, NOT Aganitha"
+    ],
+    "claimsVsReality": "Markets itself as a frontier 'AI for science' company across generative AI, LLMs, QM/MD and antibody design, but is a ~80-person computational-services/consulting shop orchestrating third-party foundation models, open-source bioinformatics and physics engines for pharma clients who keep the IP. Real but modest applied work; no patents, no adopted named models, no VC validation.",
+    "recommendedAmbition": {
+      "score": 40,
+      "novelty": 32,
+      "scientificDepth": 45,
+      "scale": 38,
+      "rationale": "Genuine but modest applied work (two in-silico-only preprints) inside a services/consulting model where clients keep the IP; no proprietary validated models, no patents, no peer-reviewed flagship. Mostly applied integration rather than original R&D."
+    },
+    "correctedDescription": "A Hyderabad computational-sciences services/consulting firm that builds AI-agent, LLM and physics-simulation (QM/MD) workflows for biopharma and materials clients who retain the IP, rather than a proprietary-model or frontier-discovery company.",
+    "verdict": "demote",
+    "sources": [
+      "https://www.aganitha.ai/company/engagement-models/",
+      "https://www.biorxiv.org/content/10.1101/2024.12.06.627153v1.full",
+      "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15001639/v1",
+      "https://github.com/aganitha",
+      "https://tracxn.com/d/companies/aganitha/__gslTaGj3_fYLwRA2JRoL171w-FlR85q9Y7Q0o-TlC8A"
+    ]
+  },
+  {
+    "id": "qure-ai",
+    "name": "Qure.ai Technologies",
+    "usesAI": "core",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "9 FDA 510(k) clearances verified in openFDA under applicant 'Qure.ai Technologies' (K200921, K211222, K212690, K230899, K231149, K231805, K240740, K251610, K251934) - https://api.fda.gov/device/510k.json?search=applicant:%22Qure.ai%22&limit=50 (company markets '26 cleared indications'; underlying reality is 9 actual 510(k)s)",
+      "Peer-reviewed external validation in Lancet Digital Health 2021 (TB triage, n=23,954, qXR AUC ~0.908, met WHO target profile) - https://www.thelancet.com/journals/landig/article/PIIS2589-7500(21)00116-3/fulltext",
+      "Part of WHO 2021 TB-screening guideline evidence base (AI-CAD may replace human readers) - https://pmc.ncbi.nlm.nih.gov/articles/PMC10982823/",
+      "Top performer in independent FIND/Nature evaluation - https://www.nature.com/articles/s41598-021-03265-0",
+      "EU MDR CE marking confirmed - https://www.qure.ai/us/regulatory-and-privacy",
+      "~$123M raised incl. $65M Series D (2024); investors include Merck GHI Fund and Gates Foundation"
+    ],
+    "claimsVsReality": "Core claims hold up under primary-source scrutiny: clearances are individually verifiable, validation is in top-tier journals with large samples and independent authors, and the WHO endorsement is real. Spin to flag is '26 FDA-cleared indications' (really 9 510(k)s) and self-reported lives-impacted figures.",
+    "recommendedAmbition": {
+      "score": 80,
+      "novelty": 68,
+      "scientificDepth": 84,
+      "scale": 88,
+      "rationale": "Among the world's most-deployed clinical imaging-AI companies with verifiable FDA/CE clearances, large-sample Lancet validation and WHO inclusion. Held just below frontier because the method is established supervised CNN rather than methodologically novel."
+    },
+    "correctedDescription": "Mumbai medical-imaging AI company whose deep-learning software (qXR, qER, qCT) holds nine verified FDA 510(k) clearances plus EU MDR CE marks, with Lancet Digital Health external validation and WHO TB-screening inclusion, deployed in 90+ countries.",
+    "verdict": "keep",
+    "sources": [
+      "https://api.fda.gov/device/510k.json?search=applicant:%22Qure.ai%22&limit=50",
+      "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(21)00116-3/fulltext",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10982823/",
+      "https://www.nature.com/articles/s41598-021-03265-0",
+      "https://www.qure.ai/us/regulatory-and-privacy"
+    ]
+  },
+  {
+    "id": "cellworks",
+    "name": "Cellworks Group",
+    "usesAI": "marginal",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Core tech is the Computational Omics Biology Model (CBM): a hand-curated mechanistic network (~4,000-6,000 genes, ~600,000 interactions) onto which patient genomics are mapped to simulate drug response. This is mechanistic biosimulation built by manual curation, not end-to-end ML - https://cellworks.life/biosimulation-platform",
+      "Flagship paper (Blood Advances 2019, n=50 AML/MDS, 90% accuracy) describes drug-treatment simulations on patient-specific disease networks; ML not mentioned, validated by Western blot - https://pubmed.ncbi.nlm.nih.gov/31208955/",
+      "ML appears only as a curation aid to help represent pathways mathematically, not as the predictive engine",
+      "Heavy non-peer-reviewed conference-abstract footprint (10 abstracts at ASH 2018) - https://cellworks.life/news-events/press-releases/cellworks-to-present-10-abstracts-at-2018-ASH-Annual-Meeting",
+      "CLIA certification (Jan 2025) is for the lab in Franklin TN, NOT FDA clearance of any test - https://cellworks.life/news-events/press-releases/cellworks-computational-biosimulation-lab-secures-clia-certification"
+    ],
+    "claimsVsReality": "The science is real and reasonably deep - a genome-scale curated mechanistic interactome with retrospective/prospective validation - but the 'AI-driven/AI-enhanced' branding materially overstates the ML content, which is peripheral. Clinical evidence leans on small cohorts (n~50) and abstracts, not large RCTs; 'CLIA-certified' describes the lab, not FDA-cleared tests.",
+    "recommendedAmbition": {
+      "score": 58,
+      "novelty": 60,
+      "scientificDepth": 66,
+      "scale": 50,
+      "rationale": "Distinctive whole-pathway mechanistic biosimulation with peer-reviewed (if small-cohort) validation, but it is fundamentally rule/network-based simulation with ML bolted on, not machine learning. Score reflects solid simulation science, not frontier AI."
+    },
+    "correctedDescription": "Builds a large manually-curated mechanistic computational-biology network that maps tumor genomics onto signaling pathways and runs in-silico drug simulations to predict therapy response - fundamentally a mechanistic biosimulation platform (validated in small oncology cohorts via a CLIA lab), with ML only a supporting tool.",
+    "verdict": "demote",
+    "sources": [
+      "https://cellworks.life/biosimulation-platform",
+      "https://pubmed.ncbi.nlm.nih.gov/31208955/",
+      "https://cellworks.life/news-events/press-releases/cellworks-computational-biosimulation-lab-secures-clia-certification",
+      "https://cellworks.life/news-events/press-releases/cellworks-to-present-10-abstracts-at-2018-ASH-Annual-Meeting"
+    ]
+  },
+  {
+    "id": "niramai",
+    "name": "Niramai Health Analytix",
+    "usesAI": "core",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "FDA clearance is real but narrow and is NOT the AI product: 510(k) K212965 cleared the SMILE-100 System (Class I telethermographic, product code LHQ, predicate a generic thermal camera), adjunctive use only - https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212965.pdf",
+      "Niramai concedes Thermalytix (the AI) is NOT FDA cleared; SMILE-100 has only a subset of Thermalytix features; Thermalytix is CE-marked + CDSCO/India-approved only - https://niramai.com/niramais-smile-100-system-receives-us-fda-clearance/",
+      "Lead validation (JCO Global Oncology 2020, n=470, sensitivity 91% / specificity 82% / AUC 0.90) but all authors are Niramai employees, company-sponsored, no independent replication - https://pmc.ncbi.nlm.nih.gov/articles/PMC7605380/",
+      "ML is classical: ~71 hand-engineered thermal features fed to an SVM classifier, not deep learning despite marketing - https://niramai.com/about/thermalytix/",
+      "Real-world community study (n=5,248) flagged only 62 and confirmed just 1 DCIS, illustrating a lab-vs-field gap - https://www.ijcmph.com/index.php/ijcmph/article/view/10481",
+      "Substantive deep-tech: ~39 patents (incl. granted US), founder Dr. Geetha Manjunath (IISc PhD, ex-Xerox/HP Labs AI) - https://en.wikipedia.org/wiki/Geetha_Manjunath"
+    ],
+    "claimsVsReality": "The 'US FDA clearance' is technically true but misleading: the FDA cleared SMILE-100, a Class I adjunctive thermal-imaging device (lowest-bar pathway), NOT the Thermalytix AI and not any cancer-detection performance claim. The AI is genuine classical ML (feature-extraction + SVM) but its strongest validation is company-authored and not independently replicated.",
+    "recommendedAmbition": {
+      "score": 56,
+      "novelty": 58,
+      "scientificDepth": 50,
+      "scale": 65,
+      "rationale": "Differentiated, clinically-deployed classical ML on thermal signatures with a credible deep-tech founder and large patent estate, but methodology is hand-engineered features + SVM, validation is company-authored, and the FDA narrative is overstated."
+    },
+    "correctedDescription": "Builds Thermalytix, a CE-marked / India-CDSCO-approved classical-ML (feature-extraction + SVM) software for radiation-free breast thermal screening deployed across 150+ sites in 20+ countries; its US FDA clearance covers only the narrower Class I adjunctive hardware (SMILE-100), not the AI algorithm.",
+    "verdict": "demote",
+    "sources": [
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212965.pdf",
+      "https://niramai.com/niramais-smile-100-system-receives-us-fda-clearance/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605380/",
+      "https://niramai.com/about/thermalytix/",
+      "https://www.ijcmph.com/index.php/ijcmph/article/view/10481"
+    ]
+  },
+  {
+    "id": "medgenome",
+    "name": "MedGenome Labs",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "OncoPeptVAC: a genuine named peer-reviewed deep CNN predicting neoantigen/epitope immunogenicity from peptide+HLA sequences; trained on 8,870 peptide-HLA pairs (IEDB), AUC 0.87, validated on blind test set. Scientific Reports 2021 - https://www.nature.com/articles/s41598-021-92521-4",
+      "Granted US patent with named MedGenome inventors covering the neoantigen/peptide-vaccine ML methodology: US 10,350,280 - https://uspto.report/patent/grant/10,350,280",
+      "VUS.Life (medRxiv 2025): in-house variant-pathogenicity prediction using LLM embeddings, >96% accuracy on 10,000+ variants, though leaning on third-party embedding models - https://www.medrxiv.org/content/10.1101/2025.08.08.25333318v1",
+      "GenomeAsia 100K (Nature 2019) is large-scale but classical population genetics, NOT ML - https://www.nature.com/articles/s41586-019-1793-z",
+      "Skeptical flag: a 2025 Briefings in Bioinformatics HLA-immunogenicity ML paper is Nankai University (China), NOT MedGenome"
+    ],
+    "claimsVsReality": "Fundamentally a sequencing/diagnostics lab on strong standard bioinformatics; 'AI' is real but localized to immuno-oncology (OncoPeptVAC) plus a recent variant preprint. The flagship South Asian dataset (GenomeAsia) is analyzed with classical statistics, so 'ML on large genomic datasets for drug-target discovery' is partly aspirational.",
+    "recommendedAmbition": {
+      "score": 52,
+      "novelty": 50,
+      "scientificDepth": 55,
+      "scale": 70,
+      "rationale": "Clears the applied tier on one genuine, patented, peer-reviewed model (OncoPeptVAC), but ML is narrow and the core large-scale dataset is analyzed with classical statistics, not ML. Strong scale, modest AI novelty."
+    },
+    "correctedDescription": "A Bangalore genomic-sequencing and clinical-diagnostics company with strong standard bioinformatics and large South Asian cohorts (GenomeAsia 100K), whose genuine ML R&D is concentrated in immuno-oncology - notably OncoPeptVAC, a patented, peer-reviewed deep-learning neoantigen predictor.",
+    "verdict": "demote",
+    "sources": [
+      "https://www.nature.com/articles/s41598-021-92521-4",
+      "https://uspto.report/patent/grant/10,350,280",
+      "https://www.medrxiv.org/content/10.1101/2025.08.08.25333318v1",
+      "https://www.nature.com/articles/s41586-019-1793-z"
+    ]
+  },
+  {
+    "id": "strand-life-sciences",
+    "name": "Strand Life Sciences",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "CancerSpot: genuine Strand-authored applied ML - cfDNA-methylation multi-cancer early-detection classifier using gradient-boosted trees on ~7,000 markers (688 cancer / 326 control), ~78% Stage-I sensitivity at ~97% specificity, held-out validation. medRxiv 2024 + AACR 2025 - https://www.medrxiv.org/content/10.1101/2024.12.03.24318395v1.full",
+      "StrandOmics variant scoring is rule-based, not deep learning: US patent 10,762,981 describes a 'rule-based system' producing a 7-tier pathogenicity score, ML only weighting curated evidence - https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10762981",
+      "Strand NGS (formerly Avadis NGS / GeneSpring lineage) is classical statistical bioinformatics - alignment + deterministic variant caller benchmarked vs GATK, explicitly not ML - https://www.strand-ngs.com/",
+      "Skeptical flag: CNN/MIL genomics papers surfacing under 'Strand ML' actually belong to enGenome (Univ. Pavia) and 3billion (Korea), NOT Strand"
+    ],
+    "claimsVsReality": "Marketing leans on 'AI/ML' portfolio-wide, but the revenue-generating flagship tech (Strand NGS, StrandOmics) is classical bioinformatics plus rule-based ACMG/NCCN logic plus manual curation marketed as AI. Genuine ML is confined to CancerSpot - competent but off-the-shelf algorithms, no novel methodology, no prospective validation.",
+    "recommendedAmbition": {
+      "score": 44,
+      "novelty": 34,
+      "scientificDepth": 48,
+      "scale": 48,
+      "rationale": "Mostly applied/integration with limited novelty: core products are classical bioinformatics and rule-based interpretation, with one genuine but off-the-shelf ML test (CancerSpot) lacking prospective validation."
+    },
+    "correctedDescription": "A Reliance-owned Bangalore clinical-genomics company whose core products (Strand NGS statistical analysis; StrandOmics rule-based ACMG/NCCN interpretation over a curated knowledgebase) are classical bioinformatics, with one genuinely ML-driven effort - the CancerSpot methylation multi-cancer test (gradient-boosted trees, retrospective validation).",
+    "verdict": "demote",
+    "sources": [
+      "https://www.medrxiv.org/content/10.1101/2024.12.03.24318395v1.full",
+      "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10762981",
+      "https://www.strand-ngs.com/"
+    ]
+  },
+  {
+    "id": "popvax",
+    "name": "PopVax",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "No PopVax-authored preprint, paper, named model or benchmark found; the headline 'protein design' papers are Neil King lab / UW Institute for Protein Design, with no PopVax corporate affiliation - https://pmc.ncbi.nlm.nih.gov/articles/PMC11291046/",
+      "Named method is third-party/academic: 'inverting AlphaFold2 to hallucinate immunogens' (credited to MIT's Sergey Ovchinnikov); nanoparticle scaffolds (I3-01NS) from the King lab. Described in PopVax's Substack, not a PopVax paper - https://chronicles.popvax.com/p/vacc-popvaxs-plan-to-save-1-million",
+      "Funding is real and primary-sourced: Gates Foundation $1.15M; BARDA Patch Forward Prize $2M; ~$20M Balvi+Gates open-source COVID program. No CEPI grant found despite the common attribution - https://www.businesswire.com/news/home/20241029589496/en/",
+      "Clinical status real but pre-dosing: NIAID-sponsored US Phase I under Project NextGen announced; no registered trial number and no human data as of mid-2026 - https://www.businesswire.com/news/home/20241113245697/en/",
+      "Genuine IP/platform: ~13 patent families (LNP/ionizable lipids + mRNA constructs) and an integrated GMP 'RNA Foundry'; '10-100x potency' claims are self-reported and unpublished - https://www.knowmade.com/technology-news/life-sciences-news/healthcare-technology-news/emerging-therapeutic-mrna-innovators-revealed-by-patent-monitoring-a-popvax-ip-analysis"
+    ],
+    "claimsVsReality": "Real, well-funded, vertically integrated mRNA company with genuine in-house LNP chemistry and a credible computational immunogen-design workflow, but the strongest 'AI protein design' evidence is King-lab/IPD work PopVax did not author, and its headline efficacy numbers are unpublished and not clinically validated. ML is genuine and applied, not demonstrably novel or first-party-published.",
+    "recommendedAmbition": {
+      "score": 62,
+      "novelty": 55,
+      "scientificDepth": 55,
+      "scale": 75,
+      "rationale": "Serious applied R&D with real Gates/BARDA/NIAID validation, in-house LNP chemistry and a GMP foundry, but the AI is integrative (built on frontier academic methods) with no first-party publication and no dosed trial yet - short of evidenced frontier work."
+    },
+    "correctedDescription": "A Gates/BARDA/Balvi-funded Hyderabad mRNA-vaccine company with genuine in-house LNP chemistry, an integrated R&D+GMP foundry, and a computational immunogen-design workflow built on frontier academic methods (AlphaFold2 inversion, King-lab nanoparticles); its AI is applied and credible but unpublished by PopVax, with lead candidates still preclinical/pre-trial.",
+    "verdict": "demote",
+    "sources": [
+      "https://chronicles.popvax.com/p/vacc-popvaxs-plan-to-save-1-million",
+      "https://www.businesswire.com/news/home/20241029589496/en/",
+      "https://www.businesswire.com/news/home/20241113245697/en/",
+      "https://www.knowmade.com/technology-news/life-sciences-news/healthcare-technology-news/emerging-therapeutic-mrna-innovators-revealed-by-patent-monitoring-a-popvax-ip-analysis"
+    ]
+  },
+  {
+    "id": "bugworks-research",
+    "name": "Bugworks Research",
+    "usesAI": "marginal",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "Core platform is structure-guided med-chem, not ML: the proprietary ELUDE efflux-avoidance platform yields the GYROX series via structural modification, with no computational/ML model named - https://bugworksresearch.com/",
+      "Lead asset BWC0977 is real and peer-reviewed by wet-lab/structural means: Nature Communications 2024 (microbiology + PK + structural biology, no ML) - https://www.nature.com/articles/s41467-024-52557-2",
+      "Genuine clinical-stage program: Phase 1 NCT05942820 (terminated for CMC/manufacturing reasons, not efficacy) and NCT05088421; CARB-X funded - https://clinicaltrials.gov/study/NCT05942820",
+      "The only AI/ML mention is peripheral: an ESMO IO 2023 oncology poster citing 'AI/ML driven virtual trials' (QSP-style simulation), not de novo molecular ML - https://www.prnewswire.com/news-releases/bugworks-research-inc-to-present-poster-at-the-european-society-for-medical-oncology-esmo-immuno-oncology-congress-2023-in-geneva-switzerland-302007596.html",
+      "No ML papers, named models or benchmarks by Bugworks scientists found - https://bugworksresearch.com/publications/"
+    ],
+    "claimsVsReality": "A credible, clinical-stage, traditional medicinal-chemistry antibiotics company with genuinely differentiated structural-biology assets, but 'ML-aided discovery' is essentially marketing: AI appears only as QSP virtual-trial simulation in oncology, with zero evidence of computational methods central to antibiotic discovery and no ML publications from the team.",
+    "recommendedAmbition": {
+      "score": 50,
+      "novelty": 55,
+      "scientificDepth": 68,
+      "scale": 45,
+      "rationale": "Serious, externally validated antibiotics science (Nature Comms, X-ray structures, real Phase 1, CARB-X/GARDP backing), but as an AI-for-science entity it is marginal - AI is limited to QSP virtual-trial simulation, not AI-driven discovery, so the score is pulled down from its chemistry merit."
+    },
+    "correctedDescription": "A clinical-stage Bangalore biotech using structure-guided medicinal chemistry (ELUDE efflux-avoidance platform) to develop first-in-class broad-spectrum antibiotics (GYROX/BWC0977, a dual-target topoisomerase inhibitor) and early immuno-oncology; its AI/ML footprint is limited to QSP-style virtual-trial simulation, not AI-driven molecule discovery.",
+    "verdict": "demote",
+    "sources": [
+      "https://bugworksresearch.com/",
+      "https://www.nature.com/articles/s41467-024-52557-2",
+      "https://clinicaltrials.gov/study/NCT05942820",
+      "https://www.prnewswire.com/news-releases/bugworks-research-inc-to-present-poster-at-the-european-society-for-medical-oncology-esmo-immuno-oncology-congress-2023-in-geneva-switzerland-302007596.html"
+    ]
+  },
+  {
+    "id": "boltzmann-labs",
+    "name": "Boltzmann Labs",
+    "usesAI": "applied",
+    "evidenceQuality": "weak",
+    "evidence": [
+      "Founder interview states they 'fine-tuned these open-source models' (Meta's ESM, DeepMind's AlphaFold2) - integration, not novel foundation-model R&D - https://inc42.com/startups/how-boltzmann-is-using-genai-to-speed-up-drug-discovery-in-india/",
+      "Zero primary scientific output: no papers/preprints (arXiv/bioRxiv/ChemRxiv), no patents, no benchmarks for BoltChem/ReBolt/BoltBio or predecessor Bayes Labs",
+      "No quantitative validation anywhere; 'months vs years' claims are unquantified marketing",
+      "Inconsistent funding figures (~$200K in interview vs ~$3.2M on Crunchbase) - a red flag - https://www.crunchbase.com/organization/boltzmann-labs",
+      "Rebrand of Bayes Labs (2019/2020) making the same generative-chemistry claims for years with no published deliverables - https://yourstory.com/2020/11/tech30-startup-bengaluru-drug-discovery-bayes-labs",
+      "Disambiguation: NOT Boltz PBC (boltz.bio), the MIT spinout behind Boltz-2/BoltzGen - do not credit that pedigree here"
+    ],
+    "claimsVsReality": "Markets a 'multi-agent generative AI' drug-discovery suite (BoltChem/ReBolt/BoltBio) but provides zero primary evidence and self-reports building on fine-tuned open-source models. The named tools read closer to branded wrappers than independently validated systems.",
+    "recommendedAmbition": {
+      "score": 30,
+      "novelty": 22,
+      "scientificDepth": 20,
+      "scale": 30,
+      "rationale": "Plausibly real applied integration of open-source models, but no external validation of any kind - no papers, patents, benchmarks or disclosed validated partnerships - plus a worrying claim-vs-disclosure gap and funding inconsistency. Thin."
+    },
+    "correctedDescription": "Seed-stage Hyderabad startup (formerly Bayes Labs) offering a branded suite of AI drug-discovery tools (BoltChem, ReBolt, BoltBio) built largely on fine-tuned open-source models (ESM, AlphaFold2), with no published papers, patents, benchmarks or disclosed validated partnerships.",
+    "verdict": "drop",
+    "sources": [
+      "https://inc42.com/startups/how-boltzmann-is-using-genai-to-speed-up-drug-discovery-in-india/",
+      "https://www.crunchbase.com/organization/boltzmann-labs",
+      "https://yourstory.com/2020/11/tech30-startup-bengaluru-drug-discovery-bayes-labs"
+    ]
+  },
+  {
+    "id": "1cell-ai",
+    "name": "1Cell.ai",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Flagship validated product (OncoIndx, peer-reviewed Cancers 2024) is NGS + standard bioinformatics (alignment, variant calling, SIFT/PolyPhen annotation) - no trained ML in the actual methods despite 'AI' framing - https://pmc.ncbi.nlm.nih.gov/articles/PMC11475161/",
+      "One genuine deep-learning effort: OncoPredikt HRD predicts Homologous Recombination Deficiency from H&E whole-slide images (AUC ~0.85 breast, ~0.97 ovarian), preprint + ASCO 2022 abstract, internal-validation only - https://www.preprints.org/manuscript/202506.1556",
+      "Core differentiator is wet-lab CTC technology (OncoDiscover, DCGI-approved, validated n=152 OSCC) - assay + standard statistics, no ML - https://pubmed.ncbi.nlm.nih.gov/35595620/",
+      "OncoIncytes references 'ML models' only in marketing terms - no architectures, training sizes or benchmarks disclosed - https://1cell.ai/technology/",
+      "Credible: $16M oversubscribed Series A (Celesta Capital, Cedars-Sinai), CLIA/CAP lab, 40+ ASCO/ESMO abstracts"
+    ],
+    "claimsVsReality": "Fundamentally a single-cell/liquid-biopsy diagnostics lab running standard NGS + proprietary CTC assays, with a real but secondary deep-learning thread (HRD-from-histology). The 'AI' was amplified in the rebrand from 'OneCell Diagnostics' to '1Cell.ai'; the most novel asset is wet-lab, not algorithms.",
+    "recommendedAmbition": {
+      "score": 48,
+      "novelty": 45,
+      "scientificDepth": 50,
+      "scale": 50,
+      "rationale": "Competent diagnostics company doing real science and using ML as one tool among many (one genuine internally-validated histology DL model), not frontier AI; core value and novelty are wet-lab CTC technology."
+    },
+    "correctedDescription": "A CLIA/CAP- and DCGI-accredited precision-oncology diagnostics company whose core value is wet-lab single-cell CTC isolation plus NGS/ctDNA liquid-biopsy panels; it applies ML meaningfully in one product (OncoPredikt HRD-from-histology) but the 'AI-driven platform' branding outruns its disclosed, peer-reviewed ML content.",
+    "verdict": "demote",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11475161/",
+      "https://www.preprints.org/manuscript/202506.1556",
+      "https://pubmed.ncbi.nlm.nih.gov/35595620/",
+      "https://1cell.ai/technology/"
+    ]
+  },
+  {
+    "id": "peptris",
+    "name": "Peptris Technologies",
+    "usesAI": "applied",
+    "evidenceQuality": "weak",
+    "evidence": [
+      "No AI/ML method publications, preprints or benchmarks exist (bioRxiv/arXiv/ChemRxiv/Scholar empty); the 'proprietary molecule-language LLM' claim is marketing copy with no architecture, training data or metrics - https://peptris.com/",
+      "The one patent (WO2024214117A2) is a chemistry/method-of-treatment patent with zero AI content - claims DPP-IV inhibitors (sitagliptin) for Duchenne Muscular Dystrophy via traditional wet-lab work - https://patents.google.com/patent/WO2024214117A2/en",
+      "The flagship 'India's first AI-discovered drug' (PEPR124/RT001) is repurposed sitagliptin - a decades-old approved drug, not a de novo generated compound - https://www.mdaconference.org/abstract-library/pepr124-rt001-a-repurposed-small-molecule-drug-as-a-mutation-agnostic-and-safe-therapeutic-for-duchenne-muscular-dystrophy/",
+      "Real commercial milestones: ~Rs 70 Cr Series A (Feb 2026, IAN Alpha + Speciale Invest), out-licensing to Revio Therapeutics - but these validate a repurposing program, not frontier AI - https://www.reviotx.com/blog/revio-partners-with-peptris",
+      "Real non-AI pedigree: CSO Shridhar Narayanan (FNDR founder, ~99 pharmacology pubs) - wet-lab, not ML"
+    ],
+    "claimsVsReality": "Markets generative-AI + unsupervised-learning drug design with a proprietary 'molecule-language LLM', but the only verifiable output is repurposed sitagliptin under a conventional compound patent with zero AI methodology. No primary evidence the generative engine exists as described.",
+    "recommendedAmbition": {
+      "score": 38,
+      "novelty": 30,
+      "scientificDepth": 45,
+      "scale": 38,
+      "rationale": "Mostly applied ML/integration atop a legitimate but conventional drug-repurposing program; real funding and a licensing deal, but no primary evidence of genuine generative-chemistry R&D, and the flagship 'AI-discovered' asset is a repurposed approved drug."
+    },
+    "correctedDescription": "A Series-A-funded Bangalore virtual preclinical drug-discovery company that applies predictive/ML analysis (and claims, but does not evidence, a generative 'molecule-language' model) primarily for drug repurposing; its lead asset is repurposed sitagliptin licensed to Revio for DMD, and its genuine strength is its pharmacology team rather than demonstrated frontier AI.",
+    "verdict": "demote",
+    "sources": [
+      "https://peptris.com/",
+      "https://patents.google.com/patent/WO2024214117A2/en",
+      "https://www.mdaconference.org/abstract-library/pepr124-rt001-a-repurposed-small-molecule-drug-as-a-mutation-agnostic-and-safe-therapeutic-for-duchenne-muscular-dystrophy/",
+      "https://www.reviotx.com/blog/revio-partners-with-peptris"
+    ]
+  },
+  {
+    "id": "genome-india-project",
+    "name": "GenomeIndia Project",
+    "usesAI": "marginal",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "The peer-reviewed marker paper (Nature Genetics 2025; WGS of ~10,000 individuals, 83-85 populations, ~180M variants) is population genomics, not AI - methods are classical (alignment, variant calling, ADMIXTURE/PCA, phasing/imputation) - https://www.nature.com/articles/s41588-025-02153-x",
+      "The only AI-adjacent component is DeepVariant (off-the-shelf DL variant caller) used as commodity pipeline tooling - not a scientific contribution of the project",
+      "The official site mentions no AI/ML; it describes WGS, biobanking, GWAS and IBDC archival - https://genomeindia.in/",
+      "Outputs are traditional resources: Atlas of Indian Genetic Diversity, GI-DB variant browser, Indian imputation panel - no named ML methods",
+      "The 'AI/ML to variant interpretation' framing comes from a downstream DBT call for future research using GenomeIndia data, not the project itself - https://www.biotecnika.org/2025/01/dbt-call-proposals-research-using-genomeindia-data/"
+    ],
+    "claimsVsReality": "Fundamentally a national WGS data-generation and reference-resource effort; its validated output is an Indian variant catalogue and South-Asian imputation panel built with standard bioinformatics. The 'AI variant interpretation' claim is peripheral - an embedded off-the-shelf DL caller plus an aspiration for downstream users.",
+    "recommendedAmbition": {
+      "score": 50,
+      "novelty": 35,
+      "scientificDepth": 58,
+      "scale": 88,
+      "rationale": "High scale and credible top-journal output (Nature Genetics), but AI is incidental rather than core - the only AI element is an off-the-shelf DL variant caller, and the original outputs are classical population-genomics resources. Strong as genomics, marginal as AI-for-science."
+    },
+    "correctedDescription": "A DBT-funded, ~20-institute national whole-genome-sequencing effort that sequenced 10,000+ Indians across 83-85 populations to build a reference variant catalogue and India-specific imputation panel using standard bioinformatics; AI/ML is not core, limited to an off-the-shelf DL variant caller and aspirations for downstream researchers.",
+    "verdict": "demote",
+    "sources": [
+      "https://www.nature.com/articles/s41588-025-02153-x",
+      "https://genomeindia.in/",
+      "https://www.biotecnika.org/2025/01/dbt-call-proposals-research-using-genomeindia-data/"
+    ]
+  }
+]

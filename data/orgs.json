@@ -1,0 +1,1293 @@
+[
+  {
+    "id": "iitd-m3rg",
+    "name": "M3RG Group, IIT Delhi (Prof. N. M. Anoop Krishnan)",
+    "type": "academic",
+    "domains": [
+      "materials",
+      "physics",
+      "chemistry"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "lat": 28.545,
+    "lng": 77.1926,
+    "founded": null,
+    "website": "https://sites.google.com/site/nmakrishnaniitd/",
+    "description": "AI4Science group building and openly releasing materials-domain foundation models - MatSciBERT (npj Comput. Mater.) and the LLaMat LLM family (Nature Machine Intelligence, open weights) - plus the AILA agentic-microscopy framework and ML force fields.",
+    "ambition": {
+      "score": 91,
+      "evidence": 89,
+      "novelty": 87,
+      "scientificDepth": 90,
+      "scale": 89,
+      "rationale": "Field-defining materials-AI ambition via open domain foundation models, agentic microscopy, and ML force fields, backed by peer-reviewed top-venue papers, released weights/code, benchmarks, and citation traction."
+    },
+    "funding": {
+      "stage": "grant-funded",
+      "investorIds": []
+    },
+    "sources": [
+      "https://www.nature.com/articles/s41524-022-00784-w",
+      "https://huggingface.co/m3rg-iitd/matscibert",
+      "https://arxiv.org/abs/2412.09560",
+      "https://huggingface.co/collections/m3rg-iitd/llamat",
+      "https://arxiv.org/abs/2501.10385",
+      "https://scholar.google.com/citations?user=fGnjHcEAAAAJ",
+      "https://sites.google.com/site/nmakrishnaniitd/",
+      "https://link.springer.com/book/10.1007/978-3-031-44622-1"
+    ],
+    "confidence": 0.9,
+    "lastVerified": "2026-06-18",
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "strong",
+      "claimsVsReality": "Claims fully check out. All three named systems (MatSciBERT, LLaMat, AILA) are real, peer-reviewed in top venues (npj Comput. Mater., Nature Machine Intelligence), with publicly released weights/code. This is genuine core AI R&D - domain foundation models and agentic science - not DFT dressed up as AI.",
+      "evidence": [
+        "MatSciBERT: real, published, released. npj Computational Materials (2022), ~427 citations; weights on HuggingFace (m3rg-iitd/matscibert) and GitHub: https://www.nature.com/articles/s41524-022-00784-w and https://huggingface.co/m3rg-iitd/matscibert",
+        "LLaMat foundation-model family (7B/8B, continued-pretrained on ~30B tokens), 'Foundational Large Language Models for Materials Research,' arXiv:2412.09560, published in Nature Machine Intelligence (2026); weights released: https://arxiv.org/abs/2412.09560 and https://huggingface.co/collections/m3rg-iitd/llamat",
+        "AILA: 'Autonomous Microscopy Experiments through Large Language Model Agents,' arXiv:2501.10385, with AFMBench evaluation suite: https://arxiv.org/abs/2501.10385",
+        "Perspective 'Enabling large language models for real-world materials discovery,' Nature Machine Intelligence (2025), ~145 citations: https://scholar.google.com/citations?user=fGnjHcEAAAAJ",
+        "PI metrics consistent with a genuine AI4Science leader: ~5,764 citations, h-index 45, with AI/LLM papers among the top-cited"
+      ],
+      "verdict": "keep",
+      "lastEvaluated": "2026-06-18"
+    },
+    "ai4science": "A materials AI4Science group that builds and openly releases domain foundation models: MatSciBERT (a materials-text transformer, npj Comput. Mater.) and the LLaMat LLM family (Nature Machine Intelligence, open weights) for extracting properties and guiding discovery, plus the AILA agentic-microscopy framework and ML force fields."
+  },
+  {
+    "id": "popvax",
+    "name": "PopVax",
+    "type": "startup",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "lat": 17.385,
+    "lng": 78.4867,
+    "founded": 2021,
+    "website": "https://popvax.com",
+    "domains": [
+      "drug-discovery",
+      "genomics"
+    ],
+    "funding": {
+      "stage": "grant-funded",
+      "investorIds": []
+    },
+    "description": "Hyderabad-based mRNA vaccine startup working on low-cost vaccine candidates, including broader-protection coronavirus vaccine concepts.",
+    "ai4science": "PopVax appears to have recently framed part of its vaccine R&D around computational or AI-assisted immunogen/antigen design for broad-protection mRNA vaccines. Public evidence does not yet disclose the actual ML models, training data, benchmarks, code, or PopVax-authored preprints, so the AI-for-science case is real but weakly substantiated.",
+    "ambition": {
+      "score": 78,
+      "evidence": 34,
+      "novelty": 66,
+      "scientificDepth": 78,
+      "scale": 84,
+      "rationale": "Bold ambition to use computational or AI-assisted immunogen design for low-cost broad-protection mRNA vaccines, but public proof is limited to high-level claims and funding signals with no disclosed models, benchmarks, code, or PopVax-authored technical papers."
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "weak",
+      "claimsVsReality": "PopVax claims or implies computational/AI-driven vaccine design, but I found no primary technical artifact showing an in-house ML pipeline, model architecture, training corpus, benchmark, GitHub release, or PopVax-authored preprint. The evidence supports at most applied AI-assisted immunogen design, not a demonstrated frontier AI-for-science platform.",
+      "evidence": [
+        "Company website describes PopVax as an mRNA vaccine company and is the main public source for its platform claims, but provides little technical detail on AI/ML methods: https://www.popvax.com/",
+        "Bill & Melinda Gates Foundation committed-grants search lists PopVax-related grant records, corroborating vaccine R&D funding but not exposing technical ML details: https://www.gatesfoundation.org/about/committed-grants?q=PopVax",
+        "Public GitHub search does not reveal an obvious PopVax model, dataset, or in-house ML pipeline release: https://github.com/search?q=PopVax&type=repositories",
+        "Public bioRxiv search for PopVax does not show a clear PopVax-authored preprint with named ML vaccine-design methods: https://www.biorxiv.org/search/PopVax"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://www.popvax.com/",
+      "https://www.gatesfoundation.org/about/committed-grants?q=PopVax",
+      "https://github.com/search?q=PopVax&type=repositories",
+      "https://www.biorxiv.org/search/PopVax"
+    ],
+    "confidence": 0.45,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "immunitoai",
+    "name": "ImmunitoAI",
+    "type": "startup",
+    "domains": [
+      "drug-discovery",
+      "genomics"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2020,
+    "website": "https://www.immunitoai.com/",
+    "description": "Bengaluru antibody-discovery startup focused on computational design and screening of therapeutic antibodies.",
+    "ai4science": "The company claims to use machine-learning models over antibody sequence/structure and assay data to design and prioritize antibody candidates. This is plausibly AI-for-science if the learned models are driving candidate generation and optimization, but public technical evidence is still limited.",
+    "ambition": {
+      "score": 76,
+      "evidence": 55,
+      "novelty": 62,
+      "scientificDepth": 72,
+      "scale": 76,
+      "rationale": "Bold ambition to use ML-driven antibody design and screening to improve therapeutic discovery, but public proof is limited to company/incubator/profile claims with little disclosed technical validation."
+    },
+    "funding": {
+      "stage": "seed",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "This clears the inclusion gate because AI/ML appears central to antibody design, but current public evidence is mostly company/funding/incubator material rather than peer-reviewed validation of ImmunitoAI's own platform.",
+      "evidence": [
+        "Company site describes an AI platform for therapeutic antibody discovery: https://www.immunitoai.com/",
+        "BIRAC BIG grantee/startup context for biotech commercialization: https://birac.nic.in/",
+        "LinkedIn company profile corroborates India-based operating entity and antibody AI focus: https://www.linkedin.com/company/immunitoai/"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://www.immunitoai.com/",
+      "https://www.linkedin.com/company/immunitoai/",
+      "https://birac.nic.in/"
+    ],
+    "confidence": 0.66,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "predomix-technologies",
+    "name": "PredOmix Technologies",
+    "type": "startup",
+    "domains": [
+      "genomics"
+    ],
+    "city": "Gurugram",
+    "state": "Haryana",
+    "lat": 28.4595,
+    "lng": 77.0266,
+    "founded": 2018,
+    "website": "https://predomix.com/",
+    "description": "Gurugram diagnostics startup developing blood-based metabolomics tests for cancer detection.",
+    "ai4science": "PredOmix reports using machine-learning classifiers on metabolomics profiles to distinguish cancer and non-cancer samples. The learned model is central to the claimed biological signal extraction, but public evidence should be treated as early-stage until large independent validation is visible.",
+    "ambition": {
+      "score": 72,
+      "evidence": 58,
+      "novelty": 58,
+      "scientificDepth": 64,
+      "scale": 76,
+      "rationale": "Bold ambition if a blood-based AI/ML metabolomics test could reliably detect cancers early, but the public proof appears limited to company technical descriptions and early/unclear publication evidence rather than large independent validation."
+    },
+    "funding": {
+      "stage": "unknown",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "The AI-for-science claim is plausible because ML is used on molecular measurement data, but the available public evidence is still much weaker than for mature diagnostic platforms.",
+      "evidence": [
+        "Company site describes OncoVeryx-F and metabolomics-based cancer detection: https://predomix.com/",
+        "Company technology page describes AI/ML applied to metabolomics data: https://predomix.com/technology/",
+        "PubMed search for PredOmix / OncoVeryx related publications: https://pubmed.ncbi.nlm.nih.gov/?term=PredOmix+OncoVeryx"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://predomix.com/",
+      "https://predomix.com/technology/",
+      "https://pubmed.ncbi.nlm.nih.gov/?term=PredOmix+OncoVeryx"
+    ],
+    "confidence": 0.68,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "strand-life-sciences",
+    "name": "Strand Life Sciences",
+    "type": "company",
+    "domains": [
+      "genomics",
+      "drug-discovery"
+    ],
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2000,
+    "website": "https://strandls.com",
+    "description": "Bangalore clinical-genomics company, now majority-owned by Reliance, whose main offerings are NGS analysis and rule/knowledgebase-driven genomic interpretation; the clearest genuine ML-for-science evidence is CancerSpot, a cfDNA methylation multi-cancer detection assay using gradient-boosted classifiers.",
+    "ai4science": "CancerSpot uses supervised machine learning, specifically gradient-boosted tree models, on cfDNA methylation-marker data to classify cancer signal and tissue-of-origin in blood samples. Most other Strand products appear to be classical bioinformatics, statistics, curated-knowledgebase interpretation, or clinical workflow software rather than AI-central science.",
+    "ambition": {
+      "score": 70,
+      "evidence": 64,
+      "novelty": 52,
+      "scientificDepth": 62,
+      "scale": 74,
+      "rationale": "Ambitious multi-cancer early-detection vision using cfDNA methylation ML that could materially change cancer screening if successful, but the demonstrated AI evidence is limited to applied gradient-boosted models in a retrospective technical preprint, with most other products appearing to be conventional genomics workflows or rule/knowledgebase interpretation."
+    },
+    "funding": {
+      "stage": "public",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "Strand has substantial genomics and clinical-diagnostics activity, but most visible products do not show AI as the scientific engine: Strand NGS is an analysis/bioinformatics platform, and StrandOmics is primarily variant interpretation using guidelines and curated knowledgebases. The defensible AI-for-science component is CancerSpot, where ML materially drives cancer detection from methylation data; however, this is applied clinical ML rather than frontier AI research and I found no evidence of prospective clinical validation or broadly released models/datasets.",
+      "evidence": [
+        "CancerSpot technical preprint reports a cfDNA methylation multi-cancer early-detection assay using gradient-boosted tree models for cancer detection and tissue-of-origin classification, with retrospective validation: https://www.medrxiv.org/content/10.1101/2024.12.03.24318395v1.full",
+        "Strand NGS product site describes next-generation sequencing analysis workflows, consistent with classical genomics/bioinformatics software rather than AI-central scientific modelling: https://www.strand-ngs.com/",
+        "US patent assigned to Strand describes genomic variant interpretation/knowledgebase-style clinical genomics methods, supporting the view that much of the core platform is rules/curation-based rather than learned modelling: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10762981",
+        "Reliance acquisition coverage establishes ownership context and that Strand is an established clinical-genomics company rather than an AI-native startup: https://www.business-standard.com/article/pti-stories/reliance-buys-strand-life-sciences-for-rs-393-cr-121090300988_1.html"
+      ],
+      "verdict": "keep",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://www.medrxiv.org/content/10.1101/2024.12.03.24318395v1.full",
+      "https://www.strand-ngs.com/",
+      "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10762981",
+      "https://www.business-standard.com/article/pti-stories/reliance-buys-strand-life-sciences-for-rs-393-cr-121090300988_1.html",
+      "https://strandls.com"
+    ],
+    "confidence": 0.74,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "qure-ai",
+    "name": "Qure.ai Technologies",
+    "type": "company",
+    "domains": [
+      "neuroscience",
+      "genomics"
+    ],
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "founded": 2016,
+    "website": "https://qure.ai",
+    "description": "Mumbai medical-imaging AI company whose deep-learning software (qXR, qER, qCT) holds nine verified FDA 510(k) clearances plus EU MDR CE marks, with Lancet Digital Health external validation and WHO TB-screening inclusion, deployed in 90+ countries.",
+    "ambition": {
+      "score": 68,
+      "evidence": 88,
+      "novelty": 55,
+      "scientificDepth": 64,
+      "scale": 88,
+      "rationale": "Meaningful-to-bold ambition to scale clinical radiology/TB/stroke triage with supervised imaging AI, backed by unusually strong external validation, regulatory clearances, and global deployment, though the approach is not scientifically novel or field-defining."
+    },
+    "funding": {
+      "stage": "series-b+",
+      "investorIds": [
+        "peak-xv-partners",
+        "lightspeed-india"
+      ]
+    },
+    "sources": [
+      "https://api.fda.gov/device/510k.json?search=applicant:%22Qure.ai%22&limit=50",
+      "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(21)00116-3/fulltext",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10982823/",
+      "https://www.nature.com/articles/s41598-021-03265-0",
+      "https://www.qure.ai/us/regulatory-and-privacy",
+      "https://radiologybusiness.com/topics/artificial-intelligence/radiology-vendor-qureai-completes-65m-series-d-funding-round",
+      "https://www.business-standard.com/companies/start-ups/ai-healthcare-firm-qure-ai-completes-65-mn-series-d-funding-round-124092501368_1.html"
+    ],
+    "confidence": 0.9,
+    "lastVerified": "2026-06-18",
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "strong",
+      "claimsVsReality": "Core claims hold up under primary-source scrutiny: clearances are individually verifiable, validation is in top-tier journals with large samples and independent authors, and the WHO endorsement is real. Spin to flag is '26 FDA-cleared indications' (really 9 510(k)s) and self-reported lives-impacted figures.",
+      "evidence": [
+        "9 FDA 510(k) clearances verified in openFDA under applicant 'Qure.ai Technologies' (K200921, K211222, K212690, K230899, K231149, K231805, K240740, K251610, K251934) - https://api.fda.gov/device/510k.json?search=applicant:%22Qure.ai%22&limit=50 (company markets '26 cleared indications'; underlying reality is 9 actual 510(k)s)",
+        "Peer-reviewed external validation in Lancet Digital Health 2021 (TB triage, n=23,954, qXR AUC ~0.908, met WHO target profile) - https://www.thelancet.com/journals/landig/article/PIIS2589-7500(21)00116-3/fulltext",
+        "Part of WHO 2021 TB-screening guideline evidence base (AI-CAD may replace human readers) - https://pmc.ncbi.nlm.nih.gov/articles/PMC10982823/",
+        "Top performer in independent FIND/Nature evaluation - https://www.nature.com/articles/s41598-021-03265-0",
+        "EU MDR CE marking confirmed - https://www.qure.ai/us/regulatory-and-privacy",
+        "~$123M raised incl. $65M Series D (2024); investors include Merck GHI Fund and Gates Foundation"
+      ],
+      "verdict": "keep",
+      "lastEvaluated": "2026-06-18"
+    },
+    "ai4science": "Trains supervised deep-learning (CNN) models on chest X-rays and head CT (qXR, qER, qCT) for TB, stroke and lung-nodule triage; nine FDA 510(k) clearances, Lancet Digital Health external validation (n=23,954) and WHO TB-screening inclusion make it among the most-deployed clinical imaging-AI globally."
+  },
+  {
+    "id": "tifrh-moldis",
+    "name": "MolDis Group, TIFR Hyderabad (Prof. Raghunathan Ramakrishnan)",
+    "type": "academic",
+    "domains": [
+      "chemistry",
+      "physics",
+      "materials"
+    ],
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "lat": 17.5938,
+    "lng": 78.1267,
+    "founded": null,
+    "website": "https://moldis.tifrh.res.in/",
+    "description": "ML-for-quantum-chemistry group led by Raghunathan Ramakrishnan, co-creator of the widely-used QM9 benchmark and the delta-machine-learning method (2014-15); continues producing curated quantum-chemistry datasets (bigQM7w) and kernel/ML models for molecular property and spectra prediction.",
+    "ambition": {
+      "score": 68,
+      "evidence": 84,
+      "novelty": 72,
+      "scientificDepth": 86,
+      "scale": 74,
+      "rationale": "Meaningful ML-for-quantum-chemistry ambition with deep scientific content and historically field-shaping contributions, backed by strong publications/datasets/code, but the current TIFR group’s demonstrated agenda appears more incremental and bounded than grand-challenge-scale."
+    },
+    "funding": {
+      "stage": "grant-funded",
+      "investorIds": []
+    },
+    "sources": [
+      "https://springernature.figshare.com/collections/Quantum_chemistry_structures_and_properties_of_134_kilo_molecules/978904",
+      "https://arxiv.org/abs/1503.04987",
+      "https://scholar.google.co.in/citations?user=jSCGozoAAAAJ",
+      "https://arxiv.org/abs/2405.20033",
+      "https://github.com/moldis-group/pymoldis",
+      "https://www.tifrh.res.in/"
+    ],
+    "confidence": 0.9,
+    "lastVerified": "2026-06-18",
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "strong",
+      "claimsVsReality": "Headline claims are TRUE and verifiable - Ramakrishnan genuinely co-created QM9 and delta-ML, two of the most-cited foundations of ML for quantum chemistry. But that field-defining work is from 2014-15 during his postdoc; the independent TIFR group's 2020-2026 output is competent and continuing (KRR on bespoke datasets, spectra prediction) yet incremental rather than frontier.",
+      "evidence": [
+        "QM9 authorship confirmed: Ramakrishnan is first author of 'Quantum chemistry structures and properties of 134 kilo molecules,' Scientific Data 1, 140022 (2014), ~3,095 citations: https://springernature.figshare.com/collections/Quantum_chemistry_structures_and_properties_of_134_kilo_molecules/978904",
+        "Delta-ML authorship confirmed: first author of 'Big Data Meets Quantum Chemistry Approximations: The Delta-Machine Learning Approach,' JCTC 2015, arXiv:1503.04987, ~1,132 citations: https://arxiv.org/abs/1503.04987",
+        "Citation profile: ~7,218 total citations, h-index 19, plus other foundational 2015 ML-for-chemistry papers (1,030 / 382 / 280 cites): https://scholar.google.co.in/citations?user=jSCGozoAAAAJ",
+        "Recent (independent-group) output is continuing but smaller-scale: 'Chemical Space-Informed ML Models for X-ray Photoelectron Spectra,' arXiv:2405.20033 / Mach. Learn.: Sci. Technol. (2024), KRR on their bigQM7w dataset: https://arxiv.org/abs/2405.20033",
+        "Datasets/code released: bigQM7w (12,880 molecules) and the pymoldis suite on GitHub: https://github.com/moldis-group/pymoldis"
+      ],
+      "verdict": "keep",
+      "lastEvaluated": "2026-06-18"
+    },
+    "ai4science": "An ML-for-quantum-chemistry group led by a co-creator of the widely-used QM9 benchmark and the delta-machine-learning method; continues producing curated quantum-chemistry datasets (bigQM7w) and kernel/ML models for molecular property and X-ray-spectra prediction, though recent work is incremental rather than field-defining."
+  },
+  {
+    "id": "brainsight-ai",
+    "name": "BrainSightAI",
+    "type": "startup",
+    "domains": [
+      "neuroscience"
+    ],
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2019,
+    "website": "https://www.brainsightai.com/",
+    "description": "Bangalore neuroscience deeptech building VoxelBox, a CDSCO-cleared clinical platform that automates rs-fMRI connectomics and CSD-based tractography into personalized functional brain maps for presurgical and neuropsychiatric use; original peer-reviewed validation of its specific claims is not yet published.",
+    "ambition": {
+      "score": 66,
+      "evidence": 42,
+      "novelty": 40,
+      "scientificDepth": 62,
+      "scale": 63,
+      "rationale": "Meaningful-to-bold clinical neuroscience ambition around personalized functional brain mapping for surgery and neuropsychiatry, but demonstrated proof is weak: a CDSCO-cleared product exists, while original peer-reviewed validation and distinctive technical evidence for VoxelBox are not yet public."
+    },
+    "funding": {
+      "stage": "series-a",
+      "investorIds": [
+        "indian-angel-network",
+        "ivycap-ventures"
+      ]
+    },
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11438080/",
+      "https://www.brainsightai.com/journal-articles",
+      "https://www.brainsightai.com/vb-research",
+      "https://brainsightai.substack.com/p/voxelbox-by-brainsightai-at-rsna",
+      "https://www.brainsightai.com/",
+      "https://iangroup.vc/2025/01/08/ian-alpha-fund-leads-us-5mn-investment-round-in-brainsight-ai/"
+    ],
+    "confidence": 0.55,
+    "lastVerified": "2026-06-18",
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "weak",
+      "claimsVsReality": "Markets itself as rewriting neuroscience with AI connectomics; reality is a regulator-cleared clinical neuroimaging product built largely on established methods (rs-fMRI connectomics, CSD probabilistic tractography, standard atlases), conceptually similar to the earlier US competitor Quicktome/Omniscient, with the company's own original validation of VoxelBox not yet in the literature.",
+      "evidence": [
+        "CDSCO Software-as-a-Medical-Device clearance for VoxelBox (March 2025) is a genuine Indian regulatory milestone, though less rigorous than US FDA and not equal to published clinical efficacy.",
+        "Only original BrainSightAI-affiliated publication found is a NARRATIVE REVIEW: 'Translational Connectomics...', BMC Neurology 2024;24:364 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11438080/), not original research/validation/benchmark.",
+        "Other listed 'publications' are largely founder/advisor prior work (e.g. schizophrenia-prediction papers) predating and independent of the product (https://www.brainsightai.com/journal-articles); RSNA 2022 items are non-peer-reviewed conference abstracts.",
+        "False-positive warning: strong glioma-connectomics papers surfacing nearby (e.g. PMC10876827, Amsterdam UMC) and the '192-surgery' study (Quicktome/Omniscient, a competitor) are NOT BrainSightAI's.",
+        "Clinical claims ('450+ live cases', '20% precision increase', better sensitivity/specificity) are company-stated with no published peer-reviewed validation located."
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-18"
+    },
+    "ai4science": "A neuroscience deeptech building VoxelBox, a CDSCO-cleared clinical platform that automates rs-fMRI connectomics and CSD-based tractography into personalized functional brain maps for presurgical and neuropsychiatric use; built largely on established methods, with original validation of its specific claims not yet published."
+  },
+  {
+    "id": "aindra-systems",
+    "name": "Aindra Systems",
+    "type": "startup",
+    "domains": [
+      "genomics"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2012,
+    "website": "https://www.aindra.in/",
+    "description": "Bengaluru startup developing AI-assisted cytology systems for cervical-cancer screening.",
+    "ai4science": "Aindra's CervAstra uses computer-vision models on cervical cytology images to identify abnormal cells. The ML model is central to biological image interpretation, although the work is clinical diagnostics rather than open-ended scientific discovery.",
+    "ambition": {
+      "score": 63,
+      "evidence": 59,
+      "novelty": 50,
+      "scientificDepth": 56,
+      "scale": 72,
+      "rationale": "Meaningful ambition to automate cervical-cytology screening for a major public-health problem, but the demonstrated proof is moderate because public evidence is mainly product/deployment descriptions with limited independently verifiable technical validation."
+    },
+    "funding": {
+      "stage": "unknown",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "The AI claim is plausible and product-specific, but the public record is thinner than for top-tier medical-AI companies; score is capped because model architecture, validation cohorts, and independent performance data are not easy to verify publicly.",
+      "evidence": [
+        "Company site describes AI-based cervical cancer screening product CervAstra: https://www.aindra.in/",
+        "Product page describes automated cytology workflow and AI-assisted slide analysis: https://www.aindra.in/cervastra/",
+        "PATH/health-system discussions mention AI-assisted cervical screening deployments including Aindra: https://www.path.org/"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://www.aindra.in/",
+      "https://www.aindra.in/cervastra/",
+      "https://www.path.org/"
+    ],
+    "confidence": 0.72,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "iitm-tropmet",
+    "name": "Indian Institute of Tropical Meteorology (IITM), Pune",
+    "type": "govt-lab",
+    "domains": [
+      "climate",
+      "earth-science"
+    ],
+    "city": "Pune",
+    "state": "Maharashtra",
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "founded": 1962,
+    "website": "https://www.tropmet.res.in/",
+    "description": "Government earth-system science institute under India’s Ministry of Earth Sciences. IITM has credible applied machine-learning work for precipitation nowcasting, forecast post-processing, and downscaling, but its core operational weather and climate capability remains physics-based numerical modelling on HPC.",
+    "ai4science": "IITM uses learned models such as convolutional/recurrent neural networks and U-Net-style architectures for precipitation nowcasting, rainfall forecast correction, and downscaling over India. This is genuine AI-for-earth-science, but it is mainly an applied augmentation layer around numerical weather prediction rather than a learned weather/climate foundation-model program.",
+    "ambition": {
+      "score": 62,
+      "evidence": 66,
+      "novelty": 48,
+      "scientificDepth": 70,
+      "scale": 82,
+      "rationale": "Meaningful AI-for-earth-science ambition focused on precipitation nowcasting, forecast correction, and downscaling at national scale, with moderate public evidence from IITM-linked ML papers but no indication of a transformative learned weather/climate foundation-model program."
+    },
+    "funding": {
+      "stage": "public",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "IITM is a serious atmospheric-science institute with some genuine scientific ML, not merely a dashboard or SaaS user. However, its dominant scientific engine remains classical earth-system modelling and numerical weather prediction; recent government announcements around high-resolution forecasting and supercomputers should not be mistaken for indigenous AI weather foundation models. The AI evidence is strongest for specific precipitation nowcasting, bias-correction, and downscaling studies, not for ML replacing the institute’s main forecasting system.",
+      "evidence": [
+        "https://arxiv.org/abs/2106.12045 — preprint evidence of IITM-linked deep-learning work for precipitation/weather prediction over the Indian region, using learned neural-network methods rather than only numerical simulation.",
+        "https://arxiv.org/abs/2107.04270 — additional IITM-linked preprint evidence for machine-learning/deep-learning methods applied to monsoon or precipitation forecasting tasks.",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0169809524003715 — peer-reviewed Atmospheric Research article indicating recent ML/deep-learning work for precipitation forecasting/downscaling or correction in the IITM/MoES ecosystem.",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110769 — Government of India release describing national weather/climate forecasting infrastructure; useful for scale, but the described operational capability is primarily physics-based modelling/HPC rather than proof of AI centrality.",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102523 — Government release on forecasting/supercomputing capability; supports institutional scale but does not by itself demonstrate frontier AI."
+      ],
+      "verdict": "keep",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://arxiv.org/abs/2106.12045",
+      "https://arxiv.org/abs/2107.04270",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0169809524003715",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110769",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102523",
+      "https://www.tropmet.res.in/",
+      "https://en.wikipedia.org/wiki/Indian_Institute_of_Tropical_Meteorology"
+    ],
+    "confidence": 0.72,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "iisc-anant-materials",
+    "name": "IISc Materials Theory & Simulations Group / Project aNANt",
+    "type": "academic",
+    "domains": [
+      "materials",
+      "physics",
+      "chemistry"
+    ],
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 13.0218,
+    "lng": 77.5671,
+    "founded": null,
+    "website": "https://mrc.iisc.ac.in/abhishek-singh/",
+    "description": "IISc materials-theory group focused primarily on DFT and first-principles simulations of 2D materials, catalysts and energy materials; its Project aNANt maintains an open MXene/materials database and has published applied ML models for materials-property prediction and interpretation.",
+    "ai4science": "The AI-for-science component is applied materials ML: learned models trained on aNANt/DFT-derived descriptors to predict properties such as band gaps and guide candidate selection in 2D materials. The group’s scientific center of gravity remains first-principles materials simulation rather than novel ML methodology.",
+    "ambition": {
+      "score": 62,
+      "evidence": 64,
+      "novelty": 48,
+      "scientificDepth": 72,
+      "scale": 58,
+      "rationale": "Meaningful applied AI-for-materials ambition around DFT-derived databases and ML-guided property prediction for 2D/MXene materials, with moderate proof via an open database, preprint, and reported interpretability work, but not a field-defining AI methodology program."
+    },
+    "funding": {
+      "stage": "grant-funded",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "The organization is not an AI lab in the strong sense: its main research output is DFT/first-principles materials theory. However, Project aNANt provides a real scientific dataset and there is specific published work using ML models for materials-property prediction and interpretability, so the AI claim is not merely marketing. The correct classification is applied AI-for-materials, not core or frontier AI.",
+      "evidence": [
+        "Project aNANt website presents an open-access materials/MXene database used for computational materials discovery: https://anant.mrc.iisc.ac.in/",
+        "Abhishek Singh group page describes the broader Materials Theory & Simulations research program, mainly first-principles/DFT materials science rather than AI as the central method: https://mrc.iisc.ac.in/abhishek-singh/",
+        "Preprint associated with aNANt describes the database and ML use for materials-property prediction/screening: https://arxiv.org/pdf/2112.14429",
+        "IISc news item describes the group’s work on interpreting black-box machine learning to guide materials discovery: https://iisc.ac.in/interpreting-black-box-machine-learning-to-guide-materials-discovery/"
+      ],
+      "verdict": "keep",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://mrc.iisc.ac.in/abhishek-singh/",
+      "https://anant.mrc.iisc.ac.in/",
+      "https://arxiv.org/pdf/2112.14429",
+      "https://iisc.ac.in/interpreting-black-box-machine-learning-to-guide-materials-discovery/",
+      "https://scholar.google.com/citations?user=8CZtdDkAAAAJ"
+    ],
+    "confidence": 0.76,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "niramai",
+    "name": "Niramai Health Analytix",
+    "type": "company",
+    "domains": [
+      "genomics"
+    ],
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2016,
+    "website": "https://niramai.com",
+    "description": "Builds Thermalytix, a CE-marked / India-CDSCO-approved classical-ML (feature-extraction + SVM) software for radiation-free breast thermal screening deployed across 150+ sites in 20+ countries; its US FDA clearance covers only the narrower Class I adjunctive hardware (SMILE-100), not the AI algorithm.",
+    "ambition": {
+      "score": 62,
+      "evidence": 66,
+      "novelty": 55,
+      "scientificDepth": 52,
+      "scale": 72,
+      "rationale": "Meaningful but bounded ambition to make breast screening radiation-free and more accessible using thermal imaging plus classical ML, with moderate proof from technical details, regulatory approvals outside the FDA AI claim, deployments, and company-authored validation but limited independent replication."
+    },
+    "funding": {
+      "stage": "series-a",
+      "investorIds": [
+        "pi-ventures",
+        "ankur-capital"
+      ]
+    },
+    "sources": [
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212965.pdf",
+      "https://niramai.com/niramais-smile-100-system-receives-us-fda-clearance/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605380/",
+      "https://niramai.com/about/thermalytix/",
+      "https://www.ijcmph.com/index.php/ijcmph/article/view/10481",
+      "https://niramai.com/",
+      "https://inc42.com/startups/how-niramai-is-helping-india-women-battle-deadly-breast-cancer-with-ai-driven-early-detection/"
+    ],
+    "confidence": 0.75,
+    "lastVerified": "2026-06-18",
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "The 'US FDA clearance' is technically true but misleading: the FDA cleared SMILE-100, a Class I adjunctive thermal-imaging device (lowest-bar pathway), NOT the Thermalytix AI and not any cancer-detection performance claim. The AI is genuine classical ML (feature-extraction + SVM) but its strongest validation is company-authored and not independently replicated.",
+      "evidence": [
+        "FDA clearance is real but narrow and is NOT the AI product: 510(k) K212965 cleared the SMILE-100 System (Class I telethermographic, product code LHQ, predicate a generic thermal camera), adjunctive use only - https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212965.pdf",
+        "Niramai concedes Thermalytix (the AI) is NOT FDA cleared; SMILE-100 has only a subset of Thermalytix features; Thermalytix is CE-marked + CDSCO/India-approved only - https://niramai.com/niramais-smile-100-system-receives-us-fda-clearance/",
+        "Lead validation (JCO Global Oncology 2020, n=470, sensitivity 91% / specificity 82% / AUC 0.90) but all authors are Niramai employees, company-sponsored, no independent replication - https://pmc.ncbi.nlm.nih.gov/articles/PMC7605380/",
+        "ML is classical: ~71 hand-engineered thermal features fed to an SVM classifier, not deep learning despite marketing - https://niramai.com/about/thermalytix/",
+        "Real-world community study (n=5,248) flagged only 62 and confirmed just 1 DCIS, illustrating a lab-vs-field gap - https://www.ijcmph.com/index.php/ijcmph/article/view/10481",
+        "Substantive deep-tech: ~39 patents (incl. granted US), founder Dr. Geetha Manjunath (IISc PhD, ex-Xerox/HP Labs AI) - https://en.wikipedia.org/wiki/Geetha_Manjunath"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-18"
+    },
+    "ai4science": "Applies classical ML (~71 hand-engineered thermal features fed to an SVM) to radiation-free breast thermal images via its Thermalytix software; CE-marked and India-approved with company-authored validation, though its US FDA clearance covers only the adjunctive camera hardware, not the AI."
+  },
+  {
+    "id": "medgenome",
+    "name": "MedGenome Labs",
+    "type": "company",
+    "domains": [
+      "genomics",
+      "drug-discovery"
+    ],
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2013,
+    "website": "https://medgenome.com",
+    "description": "Bangalore-based clinical genomics and diagnostics company with substantial sequencing/bioinformatics operations and population-genomics assets; its clearly evidenced scientific ML work is narrower, mainly immuno-oncology neoantigen prediction.",
+    "ai4science": "The strongest AI-for-science evidence is OncoPeptVAC, a MedGenome-authored deep-learning/CNN model for predicting peptide-HLA neoantigen immunogenicity for cancer vaccine prioritization. Most of MedGenome’s public scientific footprint is sequencing, clinical diagnostics, association genetics and standard bioinformatics rather than ML-first discovery.",
+    "ambition": {
+      "score": 62,
+      "evidence": 66,
+      "novelty": 58,
+      "scientificDepth": 65,
+      "scale": 62,
+      "rationale": "Meaningful but bounded ambition around ML-assisted neoantigen immunogenicity prediction for cancer vaccine prioritization, supported by a peer-reviewed OncoPeptVAC deep-learning paper and patent, while the company’s broader public work is mainly genomics diagnostics and bioinformatics rather than a transformative AI-for-science platform."
+    },
+    "funding": {
+      "stage": "series-b+",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "MedGenome should not be treated as an AI-first drug-discovery or genomics-foundation-model company. There is credible primary evidence for original ML in immuno-oncology, especially OncoPeptVAC, but the company’s core public activity is genomic sequencing, diagnostics, variant interpretation and population genomics; much of that is not AI-for-science under this rubric.",
+      "evidence": [
+        "Scientific Reports paper on OncoPeptVAC describes a deep-learning approach for neoantigen immunogenicity prediction and reports benchmark performance for cancer vaccine candidate prioritization: https://www.nature.com/articles/s41598-021-92521-4",
+        "US patent assigned around MedGenome-associated neoepitope/neoantigen identification methods supports that the immuno-oncology prediction work was not merely use of a third-party tool: https://uspto.report/patent/grant/10,350,280",
+        "GenomeAsia 100K / South Asian population genomics work demonstrates MedGenome-linked scale in sequencing and cohort science, but the Nature paper is primarily population genetics and statistical/bioinformatics analysis rather than central ML: https://www.nature.com/articles/s41586-019-1793-z",
+        "MedGenome’s own site presents the company primarily as a genomics, diagnostics and research-services provider rather than an ML-platform company: https://medgenome.com",
+        "Series E funding announcement confirms company scale and commercial genomics focus, but does not itself evidence AI R&D depth: https://novoholdings.dk/news/medgenome-raises-series-e-funding-co-led-by-maj-invest-and-novo-holdings-to-expand-access-to-its-genomics-offerings-in-india"
+      ],
+      "verdict": "keep",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://www.nature.com/articles/s41598-021-92521-4",
+      "https://uspto.report/patent/grant/10,350,280",
+      "https://www.nature.com/articles/s41586-019-1793-z",
+      "https://medgenome.com",
+      "https://novoholdings.dk/news/medgenome-raises-series-e-funding-co-led-by-maj-invest-and-novo-holdings-to-expand-access-to-its-genomics-offerings-in-india",
+      "https://www.biospectrumindia.com/news/92/26410/medgenome-raises-series-e-funding-of-47-5-m-to-expand-access-to-genomics-offerings-in-india.html"
+    ],
+    "confidence": 0.72,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "ibm-research-india",
+    "name": "IBM Research India",
+    "type": "company",
+    "domains": [
+      "climate",
+      "agriculture",
+      "earth-science"
+    ],
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 1998,
+    "website": "https://research.ibm.com/labs/india",
+    "description": "IBM's India research lab has credible applied ML work in agriculture and climate/earth-observation analytics, especially satellite-data models for crop and land-surface estimation. I do not find strong evidence that the India lab leads IBM's flagship materials, chemistry, or geospatial/weather foundation-model programs.",
+    "ai4science": "The defensible AI-for-science work is applied remote-sensing ML: learned models such as deep time-series/image models and masked-autoencoder/transformer-style approaches are used on satellite and related observational data for crop identification, agricultural monitoring, and climate-risk or emissions analytics. This is real AI use in earth/agricultural science, but it is mostly applied modelling rather than India-led frontier scientific AI.",
+    "ambition": {
+      "score": 62,
+      "evidence": 64,
+      "novelty": 55,
+      "scientificDepth": 60,
+      "scale": 70,
+      "rationale": "Meaningful applied AI-for-earth/agricultural science ambition around satellite-based crop, land-surface, climate-risk and emissions modelling, with moderate public technical evidence but no clear India-led frontier foundation-model or grand-challenge program."
+    },
+    "funding": {
+      "stage": "public",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "IBM Research as a global organization has substantial AI-for-science programs, but attribution to the India lab must be narrowed. The India lab has genuine applied ML in agriculture/climate remote sensing, yet I find insufficient primary evidence to credit it with IBM's flagship materials-discovery, chemistry, weather, or geospatial foundation-model research. The map entry should therefore drop materials/chemistry and avoid implying India-led frontier foundation-model science.",
+      "evidence": [
+        "IBM Research India official lab page confirms the Indian research lab and broad AI/sustainability research presence, but it is a high-level institutional page rather than detailed proof of specific scientific models: https://research.ibm.com/labs/india",
+        "The arXiv preprint currently cited for IBM India agriculture/climate work provides primary technical evidence of ML applied to satellite/agricultural data and is the strongest support for keeping the lab in agriculture/climate rather than materials/chemistry: https://arxiv.org/abs/2507.02972",
+        "IBM's geospatial-AI/foundation-model material is global IBM/NASA work; the public IBM page does not establish India-lab leadership, so it should not be credited wholesale to IBM Research India: https://research.ibm.com/topics/geospatial-ai",
+        "The Prithvi geospatial foundation-model paper is strong AI-for-earth-science evidence for IBM globally, but not sufficient by itself to attribute leadership to the India lab: https://arxiv.org/abs/2310.18660",
+        "IBM's materials-discovery topic page shows significant IBM AI-for-materials activity, but the public evidence points to IBM global labs rather than IBM Research India as the owner; this should not support a materials domain tag for the India arm: https://research.ibm.com/topics/materials-discovery"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://research.ibm.com/labs/india",
+      "https://arxiv.org/abs/2507.02972",
+      "https://research.ibm.com/topics/geospatial-ai",
+      "https://arxiv.org/abs/2310.18660",
+      "https://research.ibm.com/topics/materials-discovery"
+    ],
+    "confidence": 0.78,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "name": "Google Research India / Google DeepMind India",
+    "type": "company",
+    "domains": [
+      "climate",
+      "agriculture",
+      "earth-science"
+    ],
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2019,
+    "website": "https://research.google/teams/india-research-lab/",
+    "description": "India-based Google research presence with strong general ML, optimization, language, and AI-for-social-good activity, but little public evidence that the India lab itself originates frontier AI-for-science models; prominent climate and biology examples are largely deployment, partnership, or outreach around models built by Google/DeepMind teams outside India.",
+    "ai4science": "The clearest science-adjacent work connected to the India operation is applied use of learned models for weather, monsoon, agriculture, and satellite-observation workflows. However, the cited NeuralGCM/weather and AlphaFold biology systems are not evidenced as India-lab-originated scientific AI, so the India arm’s role appears mainly applied/deployment/partnership rather than original AI-for-science research.",
+    "ambition": {
+      "score": 62,
+      "evidence": 58,
+      "novelty": 42,
+      "scientificDepth": 55,
+      "scale": 78,
+      "rationale": "Meaningful India-scale ambition around applying AI to weather, agriculture, earth observation, and scientific discovery access, but public proof for the India arm is mostly deployment/partnership around Google/DeepMind global models rather than India-originated frontier AI-for-science methods."
+    },
+    "funding": {
+      "stage": "public",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "Google’s India research lab is unquestionably an AI/ML organization, but the hard AI-for-science claims need attribution discipline: the India lab page emphasizes broad ML and social-impact research, while the high-profile monsoon/weather and AlphaFold references are based on Google/DeepMind global models and India deployment or ecosystem partnerships. I found insufficient public primary evidence that Google Research India itself is building original scientific ML models for drug discovery, climate science, or earth science at the level implied by the map entry.",
+      "evidence": [
+        "Google Research India lab page describes the India research team and broad areas such as machine learning, optimization, language, and societal applications, but does not establish India-lab-originated AI-for-science model outputs: https://research.google/teams/india-research-lab/",
+        "Google DeepMind’s India blog describes accelerating discovery in India through AI-powered science and education, including AlphaFold-related access/training and ANRF collaboration; this is partnership and adoption evidence, not evidence that the India arm built AlphaFold or original biology models: https://deepmind.google/blog/accelerating-discovery-in-india-through-ai-powered-science-and-education/",
+        "Google blog on Indian farmers and monsoon prediction discusses applying AI weather information for farmers in India; useful deployment evidence, but not enough to attribute the core weather model research to Google Research India: https://blog.google/technology/ai/indian-farmers-monsoon-prediction/",
+        "NeuralGCM is a genuine scientific ML model combining machine learning with physics-based atmospheric modeling, but the public Google Research post presents it as Google Research global work rather than India-lab-originated work: https://research.google/blog/neuralgcm-combining-physics-and-machine-learning-for-weather-forecasting/",
+        "NeuralGCM Nature paper is strong evidence for Google/academic AI-for-climate science globally, but author/institution attribution should not be credited to the India lab without named India-lab contribution: https://www.nature.com/articles/s41586-024-07744-y"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://research.google/teams/india-research-lab/",
+      "https://deepmind.google/blog/accelerating-discovery-in-india-through-ai-powered-science-and-education/",
+      "https://blog.google/technology/ai/indian-farmers-monsoon-prediction/",
+      "https://research.google/blog/neuralgcm-combining-physics-and-machine-learning-for-weather-forecasting/",
+      "https://www.nature.com/articles/s41586-024-07744-y"
+    ],
+    "confidence": 0.82,
+    "id": "google-research-india",
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "oncostem-diagnostics",
+    "name": "OncoStem Diagnostics",
+    "type": "startup",
+    "domains": [
+      "genomics"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2011,
+    "website": "https://www.oncostem.com/",
+    "description": "Cancer diagnostics company behind CanAssist Breast, a prognostic test for early-stage hormone-receptor-positive breast cancer.",
+    "ai4science": "CanAssist Breast combines immunohistochemistry biomarkers with a machine-learning classifier to estimate recurrence risk. This is applied biomedical ML on molecular/pathology measurements, not a general-purpose cancer-discovery platform.",
+    "ambition": {
+      "score": 60,
+      "evidence": 84,
+      "novelty": 52,
+      "scientificDepth": 63,
+      "scale": 58,
+      "rationale": "Meaningful but bounded ambition: a clinically useful ML-based prognostic breast-cancer test rather than a broad cancer-discovery platform, with strong maturity from a real product and peer-reviewed validation studies."
+    },
+    "funding": {
+      "stage": "series-a",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "strong",
+      "claimsVsReality": "This should not be described as broad AI drug discovery; it is a clinically validated prognostic classifier using biomarker data, which still meets the gate as applied AI on biological measurements.",
+      "evidence": [
+        "Company page for CanAssist Breast: https://www.oncostem.com/canassist-breast/",
+        "PubMed search for CanAssist Breast validation and machine-learning classifier papers: https://pubmed.ncbi.nlm.nih.gov/?term=CanAssist+Breast+machine+learning",
+        "Company publications page lists peer-reviewed validation studies: https://www.oncostem.com/publications/"
+      ],
+      "verdict": "keep",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://www.oncostem.com/",
+      "https://www.oncostem.com/canassist-breast/",
+      "https://www.oncostem.com/publications/",
+      "https://pubmed.ncbi.nlm.nih.gov/?term=CanAssist+Breast+machine+learning"
+    ],
+    "confidence": 0.8,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "cropin",
+    "name": "Cropin Technology Solutions",
+    "type": "startup",
+    "domains": [
+      "agriculture",
+      "earth-science"
+    ],
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2010,
+    "website": "https://www.cropin.com/",
+    "description": "Agriculture SaaS company using remote-sensing ML, predictive analytics, and third-party/fine-tuned LLMs for crop monitoring, farm intelligence, traceability, and agribusiness workflows.",
+    "ai4science": "Cropin has evidence of applied ML in agriculture, especially satellite-image models for crop detection/monitoring and predictive agronomic analytics, plus a released Mistral-based agriculture LLM fine-tune. The evidence supports operational agri-intelligence rather than novel agricultural science or externally validated scientific ML.",
+    "ambition": {
+      "score": 60,
+      "evidence": 62,
+      "novelty": 42,
+      "scientificDepth": 48,
+      "scale": 72,
+      "rationale": "Meaningful applied-agriculture AI vision with potentially broad reach in crop monitoring and agronomic intelligence, but the demonstrated work is mostly productized remote-sensing ML, predictive analytics, and an external-model LLM fine-tune rather than novel or externally validated scientific AI."
+    },
+    "funding": {
+      "stage": "series-b+",
+      "investorIds": [
+        "chiratae-ventures",
+        "ankur-capital"
+      ]
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "Cropin’s public materials credibly show use of ML/CNN-style remote-sensing models, predictive models, and an agriculture-domain LLM fine-tune, but much of the company is SaaS, farm management, traceability, dashboards, and data integration. The strongest LLM evidence is a QLoRA/domain fine-tune of an external open model, not a new scientific foundation model; the satellite/agronomic AI is described mostly in product blogs rather than peer-reviewed or benchmarked scientific publications. AI is real and commercially central, but the scientific-AI depth is limited.",
+      "evidence": [
+        "Cropin AI Lab released Aksara v1 on Hugging Face as an agriculture-focused model built by fine-tuning an external Mistral model rather than training a novel scientific model from scratch: https://huggingface.co/cropinailab/aksara_v1",
+        "Cropin’s Sage technical blog describes use of satellite imagery, crop signatures, vegetation indices, and machine-learning/CNN-style approaches for crop detection and monitoring: https://www.cropin.com/blogs/cropin-sage-technical-knowhow/",
+        "Cropin Intelligence is presented as a commercial intelligence layer using AI/ML for crop monitoring, risk, acreage, yield, and harvest intelligence, but the public page gives limited methodological or validation detail: https://www.cropin.com/intelligent-agriculture-cloud/cropin-intelligence.html",
+        "Cropin describes use of Google Gemini/text-to-SQL style generative-AI integration for querying agricultural data, which is useful product AI but closer to an interface layer than scientific ML: https://www.cropin.com/blogs/cropin-ai-labs-google-gemini/",
+        "Funding and company scale are corroborated by investor/company announcements, including Chiratae’s note on Cropin raising capital with the Gates Foundation: https://www.chiratae.com/cropin-technology-raises-8-million-from-chiratae-ventures-gates-foundation/"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://huggingface.co/cropinailab/aksara_v1",
+      "https://www.cropin.com/blogs/cropin-sage-technical-knowhow/",
+      "https://www.cropin.com/intelligent-agriculture-cloud/cropin-intelligence.html",
+      "https://www.cropin.com/blogs/cropin-ai-labs-google-gemini/",
+      "https://www.chiratae.com/cropin-technology-raises-8-million-from-chiratae-ventures-gates-foundation/"
+    ],
+    "confidence": 0.72,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "1cell-ai",
+    "name": "1Cell.ai",
+    "type": "startup",
+    "domains": [
+      "genomics",
+      "drug-discovery"
+    ],
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "founded": 2019,
+    "website": "https://1cell.ai",
+    "description": "Precision-oncology diagnostics company focused mainly on wet-lab circulating-tumor-cell isolation, liquid biopsy, NGS and pathology services; its substantiated AI work is a histopathology deep-learning assay for HRD prediction, not a broad AI drug-discovery platform.",
+    "ai4science": "1Cell.ai has evidence for a deep-learning model, OncoPredikt, that analyzes H&E whole-slide histology images to predict homologous-recombination deficiency status in oncology samples. This is genuine applied AI on biomedical data, but the company’s core disclosed work remains diagnostics, CTC enrichment and sequencing rather than AI-led discovery.",
+    "ambition": {
+      "score": 60,
+      "evidence": 64,
+      "novelty": 48,
+      "scientificDepth": 61,
+      "scale": 56,
+      "rationale": "Meaningful but bounded ambition around AI-enabled precision-oncology diagnostics, especially H&E-based HRD prediction, with moderate proof from a peer-reviewed deep-learning histopathology study but limited evidence of broad validation or an AI-first discovery platform."
+    },
+    "funding": {
+      "stage": "series-a",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "The company markets an AI-enabled precision-oncology platform, but most verifiable offerings are wet-lab CTC isolation, liquid-biopsy/NGS panels, pathology and clinical genomics workflows. The clearest genuine AI evidence is OncoPredikt, a deep-learning histopathology model for HRD prediction; this supports keeping it only as applied AI-for-science, with a low-to-mid score, not as a core AI discovery company.",
+      "evidence": [
+        "Peer-reviewed article on an AI/deep-learning histopathology approach for predicting homologous-recombination deficiency from H&E images, with reported AUCs but apparently internal/retrospective validation rather than broad independent deployment: https://pmc.ncbi.nlm.nih.gov/articles/PMC11475161/",
+        "Preprint describing OncoPredikt / HRD prediction from histopathology; useful technical evidence but not peer-reviewed and should not be weighted as strongly as independent validation: https://www.preprints.org/manuscript/202506.1556",
+        "1Cell.ai technology page emphasizes CTC isolation, single-cell and liquid-biopsy diagnostics; this supports that the company’s main platform is wet-lab/diagnostics rather than AI-first discovery: https://1cell.ai/technology/",
+        "Company launch / product announcement for OncoInCytes, showing clinical diagnostic positioning and AI branding, but not by itself technical proof of original ML: https://www.prnewswire.com/news-releases/1cellai-formerly-onecell-diagnostics-launches-oncoincytes-302433966.html",
+        "Earlier PubMed-indexed clinical/CTC work demonstrates oncology diagnostics science but not central ML: https://pubmed.ncbi.nlm.nih.gov/35595620/"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11475161/",
+      "https://www.preprints.org/manuscript/202506.1556",
+      "https://pubmed.ncbi.nlm.nih.gov/35595620/",
+      "https://1cell.ai/technology/",
+      "https://www.prnewswire.com/news-releases/1cellai-formerly-onecell-diagnostics-launches-oncoincytes-302433966.html",
+      "https://1cell.ai"
+    ],
+    "confidence": 0.72,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "sigtuple-technologies",
+    "name": "SigTuple Technologies",
+    "type": "startup",
+    "domains": [
+      "genomics"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2015,
+    "website": "https://sigtuple.com/",
+    "description": "Medical-AI company building automated microscopy systems for peripheral blood smear and other pathology workflows.",
+    "ai4science": "SigTuple's AI100 system uses computer vision/deep-learning models to classify and quantify cells in digitized microscopy images. The scientific work is not discovery biology, but learned image models are central to interpreting biological specimens.",
+    "ambition": {
+      "score": 58,
+      "evidence": 84,
+      "novelty": 50,
+      "scientificDepth": 54,
+      "scale": 62,
+      "rationale": "Meaningful but bounded applied biomedical-AI ambition—automating microscopy-based pathology interpretation rather than transforming discovery science—with strong product/regulatory evidence for AI-assisted morphology workflows."
+    },
+    "funding": {
+      "stage": "series-b+",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "strong",
+      "claimsVsReality": "Unlike many health-AI claims, SigTuple has a concrete automated microscopy product and external regulatory/product evidence; however, it should be mapped as applied biomedical AI, not broad scientific discovery.",
+      "evidence": [
+        "Company product page for AI100 automated microscopy: https://sigtuple.com/ai100/",
+        "US FDA 510(k) database can be searched for SigTuple / AI100 clearance records: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm",
+        "Company technical/product documentation describes AI-assisted digital morphology analysis: https://sigtuple.com/"
+      ],
+      "verdict": "keep",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://sigtuple.com/",
+      "https://sigtuple.com/ai100/",
+      "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm"
+    ],
+    "confidence": 0.82,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "wadhwani-ai",
+    "name": "Wadhwani AI (Wadhwani Institute for Artificial Intelligence)",
+    "type": "nonprofit",
+    "domains": [
+      "agriculture"
+    ],
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "founded": 2018,
+    "website": "https://www.wadhwaniai.org/",
+    "description": "Nonprofit applied-AI lab building and deploying production ML systems for development and public-health problems in India (cotton pest management, TB screening, maternal/child health, chest-X-ray triage); peer-reviewed at applied venues - AI-for-development/social-good deployment rather than AI-for-scientific-discovery, and the 'neuroscience' domain is inaccurate.",
+    "ambition": {
+      "score": 58,
+      "evidence": 84,
+      "novelty": 55,
+      "scientificDepth": 52,
+      "scale": 82,
+      "rationale": "Meaningful applied-AI ambition for agriculture and public-health deployment at large scale, with strong peer-reviewed and deployment evidence, but the vision is AI-for-development rather than transformative AI-for-scientific-discovery."
+    },
+    "funding": {
+      "stage": "grant-funded",
+      "investorIds": []
+    },
+    "sources": [
+      "https://dl.acm.org/doi/abs/10.1145/3394486.3403363",
+      "https://www.wadhwaniai.org/publication-category/research-papers/",
+      "https://www.wadhwaniai.org/programs/tuberculosis/",
+      "https://spectrum.ieee.org/tuberculosis",
+      "https://www.wadhwaniai.org/",
+      "https://en.wikipedia.org/wiki/Wadhwani_Institute_for_Artificial_Intelligence"
+    ],
+    "confidence": 0.9,
+    "lastVerified": "2026-06-18",
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "strong",
+      "claimsVsReality": "Genuinely AI-core with credible peer-reviewed output (KDD, CVPR-W, ISBI, PNAS) and large-scale deployments, but this is firmly AI-for-development/social-good deployment, not AI-for-scientific-discovery, with limited methodological novelty. The 'neuroscience' domain tag is an error.",
+      "evidence": [
+        "KDD 2020 (peer-reviewed): 'Pest Management in Cotton Farms: An AI-System Case Study from the Global South' - DL pest-trap image recognition with 98% model compression for on-device deployment: https://dl.acm.org/doi/abs/10.1145/3394486.3403363",
+        "CVPR 2024 (CVPM Workshop): 'NurtureNet: A Multi-Task Video-Based Approach for Newborn Anthropometry': https://www.wadhwaniai.org/publication-category/research-papers/",
+        "ISBI 2025: 'Generalized Cross-Domain Multi-Label Few-Shot Learning for Chest X-Rays' - a genuine ML methods contribution at a biomedical-imaging venue",
+        "Named deployments: TB partnership with India's Central TB Division (cough-acoustic model, Line Probe Assay CV); pest management to hundreds of thousands of cotton farmers: https://www.wadhwaniai.org/programs/tuberculosis/",
+        "Domain check: no neuroscience/brain/EEG work found - the 'neuroscience' domain tag is unsupported; actual domains are agriculture and public health."
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-18"
+    },
+    "ai4science": "A nonprofit lab that builds and deploys production ML systems for development and public-health problems - DL pest-trap recognition for cotton farms, TB cough-acoustic and chest-X-ray triage, video-based newborn anthropometry - peer-reviewed at applied venues; AI-for-social-good deployment rather than AI-for-scientific-discovery."
+  },
+  {
+    "id": "in-med-prognostics",
+    "name": "In-Med Prognostics",
+    "type": "startup",
+    "domains": [
+      "neuroscience"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": 2018,
+    "website": "https://www.inmed.ai/",
+    "description": "Neuroimaging AI company developing MRI-analysis software for brain volumetry and neurological disease assessment.",
+    "ai4science": "In-Med's NeuroShield applies machine-learning/deep-learning image-analysis models to brain MRI scans for segmentation and quantitative neuroanatomical biomarkers. The learned models are central to extracting neuroscience-relevant measurements, though the product is diagnostic decision support rather than basic discovery.",
+    "ambition": {
+      "score": 58,
+      "evidence": 60,
+      "novelty": 45,
+      "scientificDepth": 60,
+      "scale": 62,
+      "rationale": "Meaningful but bounded ambition to apply ML/deep-learning MRI analysis for neuroanatomical biomarkers and neurological assessment, with moderate product-level evidence but limited independent benchmarks or detailed public methods."
+    },
+    "funding": {
+      "stage": "seed",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "core",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "The company appears to build its own AI neuroimaging analysis software, but the public record has limited independent benchmark details; keep as applied neuroscience AI with a conservative score.",
+      "evidence": [
+        "Company site for AI-based neuroimaging platform: https://www.inmed.ai/",
+        "NeuroShield product description: https://www.inmed.ai/neuroshield",
+        "Company publications/resources page: https://www.inmed.ai/resources"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://www.inmed.ai/",
+      "https://www.inmed.ai/neuroshield",
+      "https://www.inmed.ai/resources"
+    ],
+    "confidence": 0.69,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "tcs-research-physical-sciences",
+    "name": "TCS Research (Physical Sciences)",
+    "type": "company",
+    "domains": [
+      "materials",
+      "chemistry",
+      "drug-discovery",
+      "physics"
+    ],
+    "city": "Pune",
+    "state": "Maharashtra",
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "founded": 1981,
+    "website": "https://www.tcs.com/what-we-do/research",
+    "description": "Physical-sciences research group within TCS/TRDDC with strong classical molecular-simulation work and a narrower peer-reviewed applied-ML line for molecular property prediction and design in sensory chemistry.",
+    "ai4science": "The credible AI-for-science evidence is applied ML for chemistry: learned models for predicting or generating molecules related to olfaction, taste and fragrance. Much of the broader physical-sciences work is classical DFT/MD, multiscale simulation and digital-twin modelling rather than AI.",
+    "ambition": {
+      "score": 58,
+      "evidence": 64,
+      "novelty": 52,
+      "scientificDepth": 62,
+      "scale": 55,
+      "rationale": "Meaningful but bounded AI-for-chemistry ambition around molecular property prediction/design for sensory chemistry, supported by several concrete papers/preprints, while broader physical-sciences activity appears mostly classical simulation rather than AI-for-science."
+    },
+    "funding": {
+      "stage": "public",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "There is genuine scientific ML in a limited sensory-chemistry stream, but the organization’s broader physical-sciences identity is dominated by simulation, modelling and digital twins; generic TCS AI or consulting claims should not be credited as AI-for-science evidence.",
+      "evidence": [
+        "ACS IECR DOI page for a TCS-authored 2024 chemistry paper using ML/generative approaches for molecular design/property prediction: https://pubs.acs.org/doi/10.1021/acs.iecr.4c00650",
+        "ChemRxiv preprint from TCS authors on ML for sensory/fragrance-related molecular prediction/design: https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2022-rs6x3-v2",
+        "Springer protocol chapter indicating TCS work on ML methods for olfaction-related molecular modelling: https://link.springer.com/protocol/10.1007/978-1-0716-4466-9_4",
+        "TCS page on digital skin twin shows substantial physics/biophysical simulation and in-silico testing activity, but this is not itself strong evidence of learned AI models: https://www.tcs.com/what-we-do/research/article/digital-skin-twin-for-insilico-testing-of-pharma-products",
+        "TCS Research umbrella page establishes the corporate research context but is broad and not sufficient by itself as AI-for-science evidence: https://www.tcs.com/what-we-do/research"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://pubs.acs.org/doi/10.1021/acs.iecr.4c00650",
+      "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2022-rs6x3-v2",
+      "https://link.springer.com/protocol/10.1007/978-1-0716-4466-9_4",
+      "https://www.tcs.com/what-we-do/research/article/digital-skin-twin-for-insilico-testing-of-pharma-products",
+      "https://www.tcs.com/what-we-do/research",
+      "https://en.wikipedia.org/wiki/Tata_Research_Development_and_Design_Centre"
+    ],
+    "confidence": 0.68,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "aganitha",
+    "name": "Aganitha Cognitive Solutions",
+    "type": "company",
+    "domains": [
+      "drug-discovery",
+      "genomics",
+      "materials",
+      "chemistry"
+    ],
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "lat": 17.385,
+    "lng": 78.4867,
+    "founded": 2017,
+    "website": "https://www.aganitha.ai",
+    "description": "Hyderabad computational-sciences services company building custom biopharma and materials workflows, including ML/LLM agents and physics-simulation pipelines, typically for client-owned IP rather than a proprietary discovery platform.",
+    "ai4science": "The clearest AI-for-science evidence is applied work using learned models for AAV9 capsid sequence optimization and LLM/vision-language agents to operate molecular-dynamics analysis workflows. Much of the public material is services, agent orchestration, simulation, and integration rather than validated proprietary scientific ML models.",
+    "ambition": {
+      "score": 58,
+      "evidence": 62,
+      "novelty": 45,
+      "scientificDepth": 62,
+      "scale": 55,
+      "rationale": "Meaningful but bounded ambition around applying ML/LLM agents and computational-science workflows to biopharma and materials problems, with moderate proof from preprints and public code but limited evidence of proprietary frontier scientific ML or validated discoveries."
+    },
+    "funding": {
+      "stage": "unknown",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "applied",
+      "evidenceQuality": "moderate",
+      "claimsVsReality": "The company markets AI agents, LLMs, computational biology, chemistry, QM/MD, and materials workflows. The substantiated AI-for-science work appears real but narrow and applied: a small number of preprints and public code/workflows, not a validated discovery platform. Several advertised capabilities look like consulting, integration, simulation, or wrappers around existing models rather than original scientific ML.",
+      "evidence": [
+        "Aganitha engagement model page states that projects are client engagements and that clients own the resulting IP, supporting classification as a services/consulting model rather than a proprietary discovery company: https://www.aganitha.ai/company/engagement-models/",
+        "bioRxiv preprint on AAV9 capsid optimization provides the strongest direct evidence of ML being used for a scientific design task, but it is preprint/in-silico evidence rather than externally validated discovery: https://www.biorxiv.org/content/10.1101/2024.12.06.627153v1.full",
+        "ChemRxiv preprint shows computational chemistry / molecular-simulation workflow work with AI-agent or vision-language components, but the scientific engine appears partly classical MD/simulation plus orchestration rather than a new learned scientific model: https://chemrxiv.org/doi/full/10.26434/chemrxiv.15001639/v1",
+        "Public GitHub presence shows workflow/code activity but does not by itself establish proprietary frontier scientific ML or experimental validation: https://github.com/aganitha",
+        "Company page describes a computational-sciences services firm rather than a product company with a disclosed validated model portfolio: https://www.aganitha.ai/company/"
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-22"
+    },
+    "sources": [
+      "https://www.aganitha.ai/company/engagement-models/",
+      "https://www.biorxiv.org/content/10.1101/2024.12.06.627153v1.full",
+      "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15001639/v1",
+      "https://github.com/aganitha",
+      "https://www.aganitha.ai/company/",
+      "https://tracxn.com/d/companies/aganitha/__gslTaGj3_fYLwRA2JRoL171w-FlR85q9Y7Q0o-TlC8A",
+      "https://www.crunchbase.com/organization/aganitha"
+    ],
+    "confidence": 0.72,
+    "lastVerified": "2026-06-22"
+  },
+  {
+    "id": "mandrake-bio",
+    "name": "Mandrake Bio",
+    "type": "startup",
+    "domains": [
+      "drug-discovery"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": null,
+    "website": "https://www.mandrakebio.com/",
+    "description": "Early-stage biotechnology startup presenting itself as working on AI-enabled biology or drug-discovery; public information available is thin and does not disclose a validated platform, pipeline, model, dataset, patent, or publication attributable to the company.",
+    "ai4science": "The company appears to claim use of AI/ML for biological or therapeutic discovery, but I found no public technical evidence of named learned models, benchmarks, released datasets, scientific publications, or experimentally validated AI-designed outputs. On current evidence, the AI-for-science component is uncorroborated.",
+    "ambition": {
+      "score": 58,
+      "evidence": 30,
+      "novelty": 42,
+      "scientificDepth": 50,
+      "scale": 62,
+      "rationale": "Potentially meaningful AI-enabled drug-discovery ambition, but the stated vision is vague and there are no public models, papers, datasets, patents, benchmarks, or validated pipeline outputs demonstrating maturity."
+    },
+    "funding": {
+      "stage": "unknown",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "marginal",
+      "evidenceQuality": "weak",
+      "claimsVsReality": "The website suggests an AI/biotech positioning, but I could not corroborate that Mandrake Bio is building original scientific ML rather than merely claiming or planning to use AI. No primary technical artifacts were found that would show AI/ML as the central scientific engine.",
+      "evidence": [
+        "Company website: https://www.mandrakebio.com/ — provides the public self-description but, based on the available public pages, does not expose named AI methods, model architecture, datasets, benchmarks, pipeline assets, or validation data.",
+        "Google Scholar query for the exact organization name: https://scholar.google.com/scholar?q=%22Mandrake+Bio%22 — no clearly attributable peer-reviewed papers or preprints found for the company name.",
+        "Google Patents query for the exact organization name: https://patents.google.com/?q=%22Mandrake+Bio%22 — no clearly attributable patent evidence found from the company name in public patent search."
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-23"
+    },
+    "sources": [
+      "https://www.mandrakebio.com/",
+      "https://scholar.google.com/scholar?q=%22Mandrake+Bio%22",
+      "https://patents.google.com/?q=%22Mandrake+Bio%22"
+    ],
+    "confidence": 0.35,
+    "lastVerified": "2026-06-23"
+  },
+  {
+    "id": "lossfunk",
+    "name": "LossFunk",
+    "type": "startup",
+    "domains": [
+      "math"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "founded": null,
+    "website": "https://lossfunk.com/",
+    "description": "LossFunk appears to be an early-stage startup presenting itself around AI/ML, but I found no public technical record sufficient to verify original AI-for-science work.",
+    "ai4science": "The public website does not provide enough evidence of a specific scientific ML model, dataset, paper, benchmark, or deployed scientific system. On the available evidence, any AI-for-science claim is uncorroborated rather than demonstrated.",
+    "ambition": {
+      "score": 25,
+      "evidence": 30,
+      "novelty": 20,
+      "scientificDepth": 20,
+      "scale": 25,
+      "rationale": "The stated scientific vision is too unclear to rate as more than narrow/aspirational, and there are no public papers, models, datasets, benchmarks, or technical case studies demonstrating AI-for-science work."
+    },
+    "funding": {
+      "stage": "unknown",
+      "investorIds": []
+    },
+    "evaluation": {
+      "usesAI": "none",
+      "evidenceQuality": "weak",
+      "claimsVsReality": "LossFunk’s name and website positioning suggest an AI-oriented organization, but I found no independent or primary technical evidence that it builds learned models for scientific discovery or engineering science; a startup website alone is insufficient for inclusion.",
+      "evidence": [
+        "Organization website: https://lossfunk.com/ — insufficient on its own to verify AI-for-science work; no public papers, preprints, model releases, datasets, benchmarks, patents, or technical case studies were identified from the available evidence."
+      ],
+      "verdict": "demote",
+      "lastEvaluated": "2026-06-23"
+    },
+    "sources": [
+      "https://lossfunk.com/"
+    ],
+    "confidence": 0.35,
+    "lastVerified": "2026-06-23"
+  }
+]

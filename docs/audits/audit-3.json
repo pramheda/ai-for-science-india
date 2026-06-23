@@ -1,0 +1,337 @@
+[
+  {
+    "id": "ati-motors",
+    "name": "Ati Motors",
+    "usesAI": "applied",
+    "evidenceQuality": "weak",
+    "evidence": [
+      "No peer-reviewed papers, arXiv preprints, or robotics-conference (ICRA/IROS/RSS/CVPR) publications attributable to Ati Motors found in targeted searches; zero academic footprint.",
+      "Public GitHub 'Sherpa-Research' (https://github.com/AtiMotors/Sherpa-Research) is a drive-by-wire AMR platform SOLD to academics for their own research, not an original-research repo; integrates off-the-shelf ROS1/ROS2 and V-SLAM, no novel algorithms.",
+      "Real commercial traction: $20M Series B Jan 2025 (Walden Catalyst, NGP Capital), ~$37M total, deployments at 40+ manufacturers incl. Hyundai and Forvia, ~500,000 km autonomous operation claimed (https://www.prnewswire.com/news-releases/ati-motors-raises-20m-series-b-for-global-expansion-of-its-ai-powered-robotics-workforce-302357446.html).",
+      "IISc link is biographical (co-founder interned at Robert Bosch Centre for CPS), not institutional research output (https://atimotors.com/ati-motors-history/)."
+    ],
+    "claimsVsReality": "Ati Motors honestly presents as an industrial AMR company and does not claim to be a research lab; the gap is with the map, which mis-frames applied material-handling robotics as 'AI for science.' It is competent applied autonomy product engineering with no scientific publication output.",
+    "recommendedAmbition": {
+      "score": 48,
+      "novelty": 42,
+      "scientificDepth": 18,
+      "scale": 70,
+      "rationale": "Real, hard, full-stack GPS-denied autonomy that ships at global scale, but no published methods, benchmarks, or scientific contributions. This is applied product engineering for warehouse logistics, not science; scored as applied/integration."
+    },
+    "correctedDescription": "Bangalore industrial autonomous-mobile-robot company (Sherpa tugs/lifters) using in-house 3D-LiDAR plus camera perception and GPS-denied navigation for factory and warehouse material handling; a well-funded applied-autonomy product business, not a scientific research lab.",
+    "verdict": "drop",
+    "sources": [
+      "https://github.com/AtiMotors/Sherpa-Research",
+      "https://atimotors.com/ati-motors-history/",
+      "https://www.prnewswire.com/news-releases/ati-motors-raises-20m-series-b-for-global-expansion-of-its-ai-powered-robotics-workforce-302357446.html",
+      "https://waldencatalyst.com/blog/why-walden-catalyst-led-ati-motors-usd20-million-series-b"
+    ]
+  },
+  {
+    "id": "satsure",
+    "name": "SatSure",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Real deep learning on satellite imagery (crop classification, Sentinel-2 super-resolution, soil moisture, on-orbit cloud/change detection), but on commodity free imagery (Sentinel/Landsat) wrapped in agri-lending dashboards.",
+      "KaleidEO subsidiary EO payloads OPT-120/OPT-70 with detailed specs (https://www.eoportal.org/satellite-missions/kaleideo-constellation); on-orbit edge-inference demo independently reported by SpaceNews (80x speedup, 99% data reduction) on partner hardware (https://spacenews.com/kaleideo-demonstrates-on-orbit-processing/).",
+      "Core revenue product is agri-lending analytics (Sage/SatSource) for HDFC/ICICI/Perfios (https://www.satsure.co/product/sage/).",
+      "No author-affiliated peer-reviewed papers or arXiv preprints found; no granted patent located ('patent-pending' is self-asserted)."
+    ],
+    "claimsVsReality": "Markets as deeptech 'Earth-intelligence'; the KaleidEO satellite-payload effort and a verified on-orbit edge demo make that more than marketing, but the day-to-day product is applied analytics on free public imagery sold to lenders, and novel-ML/IP claims are unsubstantiated by any publication or granted patent.",
+    "recommendedAmbition": {
+      "score": 62,
+      "novelty": 42,
+      "scientificDepth": 45,
+      "scale": 62,
+      "rationale": "Genuine applied remote-sensing ML at national scale plus an ambitious indigenous EO-payload hardware bet with a verified on-orbit demo, but no peer-reviewed publications or granted patents evidencing novel methods. Solid applied work, limited demonstrated novelty."
+    },
+    "correctedDescription": "Bangalore Earth-observation analytics company applying standard ML to mostly-free public satellite imagery for agri-lending and insurance; via its KaleidEO subsidiary it is developing indigenous high-resolution EO payloads with onboard edge compute (demoed on-orbit, launch pending).",
+    "verdict": "demote",
+    "sources": [
+      "https://www.eoportal.org/satellite-missions/kaleideo-constellation",
+      "https://spacenews.com/kaleideo-demonstrates-on-orbit-processing/",
+      "https://www.satsure.co/product/sage/",
+      "https://www.satsure.co/"
+    ]
+  },
+  {
+    "id": "cropin",
+    "name": "Cropin Technology Solutions",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Flagship GenAI 'aksara' is a QLoRA fine-tune of Mistral-7B-Instruct-v0.2 with public hyperparameters (https://huggingface.co/cropinailab/aksara_v1); the 'beats GPT-4 Turbo ~40%' claim is ROUGE-only on an internal test set with no methodology, and the promised arXiv preprint never appeared.",
+      "'Cropin Sage' is a text-to-SQL wrapper over Google Gemini Flash/Pro on GKE (https://www.cropin.com/blogs/cropin-sage-technical-knowhow/).",
+      "Real production satellite ML exists (3D-CNN + LSTM crop detection on Sentinel), but no Cropin-authored peer-reviewed papers or assigned patents were found.",
+      "Gates Foundation is governance/funding and Google is cloud/Gemini consumption, not joint frontier R&D."
+    ],
+    "claimsVsReality": "Markets as 'AI-first' with proprietary mature AI; reality is competent applied integration: a fine-tuned open Mistral, a Gemini text-to-SQL layer, and standard satellite CNNs. The strongest headline (beating GPT-4) rests on an unpublished single-metric self-benchmark.",
+    "recommendedAmbition": {
+      "score": 52,
+      "novelty": 35,
+      "scientificDepth": 35,
+      "scale": 68,
+      "rationale": "Capable applied-AI integrator at meaningful operational and geographic scale, but the AI is fine-tuning/wrapping third-party foundation models plus standard CNNs, with no novel validated agricultural ML. Mostly applied/integration."
+    },
+    "correctedDescription": "Agri-SaaS delivering farm-management, traceability and predictive analytics by applying standard ML and fine-tuning or wrapping third-party foundation models (Mistral, Gemini); a capable applied-AI integrator at scale rather than a source of novel validated agricultural ML.",
+    "verdict": "demote",
+    "sources": [
+      "https://huggingface.co/cropinailab/aksara_v1",
+      "https://www.cropin.com/blogs/cropin-sage-technical-knowhow/",
+      "https://www.cropin.com/intelligent-agriculture-cloud/cropin-intelligence.html"
+    ]
+  },
+  {
+    "id": "fasal",
+    "name": "Fasal (Wolkus Technology Solutions)",
+    "usesAI": "marginal",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Founder's own post describes Fasal uClimate AI as relating in-field information to publicly available weather forecasts, i.e. NWP bias-correction, with no architecture or accuracy disclosed (https://medium.com/fasalapp/why-fasal-built-its-own-ai-based-weather-forecast-system-fasal-%CE%BCclimate-28f2eeae80ae).",
+      "Defensible patents are sensor hardware ('System and Method for Soil Water Potential Monitoring'), not ML (https://fasal.co/).",
+      "Data correction: the biomimetic leaf-wetness patent US20230384254A1 that surfaces near Fasal is assigned to UC San Diego, NOT Fasal (https://patents.google.com/patent/US20230384254A1/en).",
+      "IMD MoU on precipitation nowcasting is the one genuine applied-forecasting signal (https://www.business-standard.com/article/companies/agri-startup-fasal-ties-up-with-imd-for-research-in-weather-forecast-models-122052400736_1.html); no peer-reviewed/arXiv/IEEE output by Fasal or founders."
+    ],
+    "claimsVsReality": "Markets as 'AI-powered precision horticulture,' but defensible IP is IoT sensor hardware and advisories are most consistent with deterministic agronomic threshold/degree-day models; the plausibly genuine ML (hyperlocal forecast bias-correction with IMD) is real but undisclosed, unpublished, and not novel.",
+    "recommendedAmbition": {
+      "score": 44,
+      "novelty": 32,
+      "scientificDepth": 30,
+      "scale": 52,
+      "rationale": "Legitimate funded IoT/agritech with hardware IP and some applied forecasting, but no disclosed models and no peer-reviewed ML; the 'AI' is largely weather-driven agronomic thresholds. Mostly applied/integration leaning thin."
+    },
+    "correctedDescription": "Commercially deployed IoT-and-agronomy precision-horticulture company whose core IP is on-farm sensor hardware; its 'AI' is mainly weather-driven agronomic threshold advisories plus applied statistical bias-correction of third-party forecasts, with no peer-reviewed ML or disclosed models.",
+    "verdict": "demote",
+    "sources": [
+      "https://medium.com/fasalapp/why-fasal-built-its-own-ai-based-weather-forecast-system-fasal-%CE%BCclimate-28f2eeae80ae",
+      "https://fasal.co/",
+      "https://patents.google.com/patent/US20230384254A1/en",
+      "https://www.business-standard.com/article/companies/agri-startup-fasal-ties-up-with-imd-for-research-in-weather-forecast-models-122052400736_1.html"
+    ]
+  },
+  {
+    "id": "brainsight-ai",
+    "name": "BrainSightAI",
+    "usesAI": "core",
+    "evidenceQuality": "weak",
+    "evidence": [
+      "CDSCO Software-as-a-Medical-Device clearance for VoxelBox (March 2025) is a genuine Indian regulatory milestone, though less rigorous than US FDA and not equal to published clinical efficacy.",
+      "Only original BrainSightAI-affiliated publication found is a NARRATIVE REVIEW: 'Translational Connectomics...', BMC Neurology 2024;24:364 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11438080/), not original research/validation/benchmark.",
+      "Other listed 'publications' are largely founder/advisor prior work (e.g. schizophrenia-prediction papers) predating and independent of the product (https://www.brainsightai.com/journal-articles); RSNA 2022 items are non-peer-reviewed conference abstracts.",
+      "False-positive warning: strong glioma-connectomics papers surfacing nearby (e.g. PMC10876827, Amsterdam UMC) and the '192-surgery' study (Quicktome/Omniscient, a competitor) are NOT BrainSightAI's.",
+      "Clinical claims ('450+ live cases', '20% precision increase', better sensitivity/specificity) are company-stated with no published peer-reviewed validation located."
+    ],
+    "claimsVsReality": "Markets itself as rewriting neuroscience with AI connectomics; reality is a regulator-cleared clinical neuroimaging product built largely on established methods (rs-fMRI connectomics, CSD probabilistic tractography, standard atlases), conceptually similar to the earlier US competitor Quicktome/Omniscient, with the company's own original validation of VoxelBox not yet in the literature.",
+    "recommendedAmbition": {
+      "score": 60,
+      "novelty": 50,
+      "scientificDepth": 52,
+      "scale": 42,
+      "rationale": "Legitimate AI-for-science domain (computational neuroscience), credentialed founders, real CDSCO clearance, but only one review-paper of original output and no published validation/benchmark; not frontier-novel given prior US competitors. Solid applied clinical neuroscience, validation-pending."
+    },
+    "correctedDescription": "Bangalore neuroscience deeptech building VoxelBox, a CDSCO-cleared clinical platform that automates rs-fMRI connectomics and CSD-based tractography into personalized functional brain maps for presurgical and neuropsychiatric use; original peer-reviewed validation of its specific claims is not yet published.",
+    "verdict": "demote",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11438080/",
+      "https://www.brainsightai.com/journal-articles",
+      "https://www.brainsightai.com/vb-research",
+      "https://brainsightai.substack.com/p/voxelbox-by-brainsightai-at-rsna"
+    ]
+  },
+  {
+    "id": "iitm-tropmet",
+    "name": "Indian Institute of Tropical Meteorology (IITM), Pune",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Multiple verifiable IITM-affiliated peer-reviewed DL papers: 'Deep learning for improved global precipitation in NWP systems' (U-Net + residual; ~doubles IMD operational precip skill, https://arxiv.org/abs/2106.12045); ConvLSTM monsoon nowcasting (https://arxiv.org/abs/2107.04270); super-resolution downscaling (https://arxiv.org/pdf/2403.17847); DL bias-correction of IITM-CFS (https://www.sciencedirect.com/science/article/abs/pii/S0169809524003715).",
+      "MoES AI/ML virtual center exists (Dec 2024, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110769); real HPC (Pratyush ~6.8PF, Arka 11.77PF, https://en.wikipedia.org/wiki/Pratyush_and_Mihir).",
+      "Flagship Bharat Forecasting System (6km on Arka) is conventional high-resolution NWP, NOT a learned model; no indigenous frontier weather/climate foundation model.",
+      "Governed by Ministry of Earth Sciences (MoES), not CSIR. Several flagship-sounding items belong to others (the npj hybrid physics-AI paper is Northeastern/ORNL; Prithvi-WxC is IBM/NASA; AiRCast-SR/DeepAssimilate belong to a former IITM scientist's US work)."
+    ],
+    "claimsVsReality": "IITM genuinely does GRL-tier applied deep-learning weather/climate science with a real AI center and serious HPC, so the 'AI' is not vaporware; but the flagship BFS is conventional NWP and there is no indigenous frontier foundation model, so prior framing overstated novelty.",
+    "recommendedAmbition": {
+      "score": 64,
+      "novelty": 44,
+      "scientificDepth": 60,
+      "scale": 70,
+      "rationale": "Credible, sustained applied DL for monsoon/precipitation forecasting and downscaling within a strong physical-science institution with petascale HPC, but its ML augments rather than replaces physics-based NWP, and the headline BFS is not a learned model. Serious applied work, moderate novelty."
+    },
+    "correctedDescription": "A Ministry of Earth Sciences institute conducting credible applied deep-learning research for monsoon and precipitation forecasting and downscaling, backed by an AI/ML virtual center and large supercomputers (Pratyush, Arka); its ML augments physics-based NWP rather than replacing it, with no indigenous frontier foundation model.",
+    "verdict": "keep",
+    "sources": [
+      "https://arxiv.org/abs/2106.12045",
+      "https://arxiv.org/abs/2107.04270",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0169809524003715",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110769",
+      "https://en.wikipedia.org/wiki/Indian_Institute_of_Tropical_Meteorology"
+    ]
+  },
+  {
+    "id": "ncmrwf",
+    "name": "National Centre for Medium Range Weather Forecasting (NCMRWF)",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Fundamentally a traditional NWP/data-assimilation center (UK Met Office Unified Model lineage; NCUM/Mithuna-FS; IMDAA reanalysis, https://rds.ncmrwf.gov.in/).",
+      "Only verified NCMRWF-authored ML paper uses CLASSICAL ML (MLR/SVR/RF/XGBoost) to bias-correct TC-intensity EPS output, Pure & Applied Geophysics 2023 (https://link.springer.com/article/10.1007/s00024-022-03206-6).",
+      "NCMRWF dashboard operates third-party AI models (Pangu/GraphCast/FourCastNet) 'initialized with NCMRWF analysis' (https://nwp.ncmrwf.gov.in/forecast-dashboard?category=aiml-products) - operation, not development.",
+      "'UP Rainfall Downscale' AI product (May 2026) is a joint IMD + IITM + NCMRWF effort, not NCMRWF-led, documented via press not papers; the most-cited Indian rainfall DL-downscaling paper is IITM's (https://arxiv.org/abs/2011.11313)."
+    ],
+    "claimsVsReality": "Government 'indigenous AI-driven' framing overstates ML originality: NCMRWF is a Unified-Model NWP center that operates third-party AI models and adds applied ML post-processing and downscaling (largely jointly with IITM/IMD), with its one peer-reviewed ML paper using classical regressors.",
+    "recommendedAmbition": {
+      "score": 50,
+      "novelty": 32,
+      "scientificDepth": 42,
+      "scale": 62,
+      "rationale": "Operationally important national NWP center now adopting ML in a supporting role (classical post-processing, joint DL downscaling, running others' AI models), but no indigenous frontier ML weather-model research. Mostly applied/integration."
+    },
+    "correctedDescription": "India's operational medium-range NWP center (Unified Model lineage, IMDAA reanalysis, Mithuna-FS) applying AI/ML in a supporting role - classical-ML post-processing, DL downscaling jointly with IITM/IMD, and operating third-party AI models on its own analyses - rather than conducting frontier indigenous ML weather-model research.",
+    "verdict": "demote",
+    "sources": [
+      "https://link.springer.com/article/10.1007/s00024-022-03206-6",
+      "https://nwp.ncmrwf.gov.in/forecast-dashboard?category=aiml-products",
+      "https://arxiv.org/abs/2011.11313",
+      "https://rds.ncmrwf.gov.in/"
+    ]
+  },
+  {
+    "id": "nbrc",
+    "name": "National Brain Research Centre (BRIC-NBRC)",
+    "usesAI": "marginal",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "BHARAT (Front. Neurol. 2019, https://pmc.ncbi.nlm.nih.gov/articles/PMC6375828/) is a conceptual Hadoop architecture proposal piloted on 128+128+128 data points with NO accuracy/sensitivity/ROC or validated classifier.",
+      "SWADESH (J. Alzheimers Dis. 2022; Front. Neurol. 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10582723/) is a real ~960+ participant multimodal cohort, but 'analytics' are standard pipelines (ANTs, FreeSurfer, SPM) plus QC, with NO trained ML/DL model or benchmark; AI is only a stated future goal.",
+      "Headline group's actual peer-reviewed science is MRS/glutathione/brain-pH neurochemistry, no CNN/DL architecture (http://www.nbrc.ac.in/newweb/wp-content/uploads/2021/01/CV-PM.pdf).",
+      "Stronger computational group (Banerjee) does biophysical whole-brain mean-field dynamical modeling - genuine computational neuroscience but dynamical-systems, not ML (https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2022.866517/full)."
+    ],
+    "claimsVsReality": "NBRC markets BHARAT/SWADESH as big-data/ML 'world's first' AI platforms; the cohort and infrastructure are real and respectable, but on primary-paper reading they are data-management/preprocessing platforms with standard pipelines and traditional statistics, with no validated ML model published, and the headline science is MRS biomarker neurochemistry.",
+    "recommendedAmbition": {
+      "score": 46,
+      "novelty": 28,
+      "scientificDepth": 45,
+      "scale": 50,
+      "rationale": "Real institute, real multimodal cohort, real biomarker and biophysical-modeling science, but the AI/ML characterization is unsupported by primary evidence - no published validated ML/DL models or benchmarks. The 'AI' label is largely branding over standard neuroimaging pipelines."
+    },
+    "correctedDescription": "A DBT-funded neuroscience institute whose neurodegeneration program built SWADESH, a real ~1,000-participant Indian multimodal MRI/MRS/neuropsychological database with standard preprocessing pipelines, and proposed BHARAT (a big-data architecture); its peer-reviewed science is MRS glutathione/pH biomarker neurochemistry and biophysical brain modeling, with no published validated ML/DL models.",
+    "verdict": "demote",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375828/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582723/",
+      "http://www.nbrc.ac.in/newweb/wp-content/uploads/2021/01/CV-PM.pdf",
+      "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2022.866517/full"
+    ]
+  },
+  {
+    "id": "google-research-india",
+    "name": "Google Research India / Google DeepMind India",
+    "usesAI": "applied",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "Monsoon/IMD forecasting is powered by NeuralGCM, built by Google Research's climate team in Mountain View with ECMWF; deployment science led by University of Chicago - the India lab is not the model author (research.google/blog/neuralgcm; blog.google/.../indian-farmers-monsoon-prediction).",
+      "'ANRF AlphaFold scaling' is a deployment/education/funding partnership ($30M challenge) giving Indian researchers access to DeepMind London models (AlphaFold3, AlphaGenome); '180,000 AlphaFold users' is an adoption stat, not India research output (deepmind.google/blog/accelerating-discovery-in-india...).",
+      "Nature 2024 flood forecasting is authored by Google Israel/Europe; India is a coverage region, not an author affiliation.",
+      "Actual India-team output (Dir. Manish Gupta) is ML/optimization (Matryoshka, Matformer, Treeformer), Indic-NLP, and AI-for-Social-Good (Milind Tambe) - none meets a hard AI-for-science bar."
+    ],
+    "claimsVsReality": "The record credited India with monsoon forecasting and AlphaFold, but both belong to parent labs (Mountain View and DeepMind London); the India lab's genuine work is ML/optimization, Indic-NLP, and social-good, not India-authored hard science.",
+    "recommendedAmbition": {
+      "score": 30,
+      "novelty": 28,
+      "scientificDepth": 18,
+      "scale": 55,
+      "rationale": "World-class ML/optimization and Indic-NLP lab, but essentially no India-authored AI-for-science hard-science output; the high-profile monsoon and AlphaFold credits are deployment/partnership roles on models built abroad. Scored low for India-team science specifically."
+    },
+    "correctedDescription": "A strong ML/optimization and Indic-NLP lab that also runs AI-for-social-good and applied earth-observation programs; its high-profile AI-for-science associations (monsoon via NeuralGCM, AlphaFold via ANRF) are deployment and partnership roles on models built by Google's US and DeepMind UK labs.",
+    "verdict": "demote",
+    "sources": [
+      "https://research.google/teams/india-research-lab/",
+      "https://deepmind.google/blog/accelerating-discovery-in-india-through-ai-powered-science-and-education/",
+      "https://blog.google/technology/ai/indian-farmers-monsoon-prediction/",
+      "https://research.google/blog/neuralgcm-combining-physics-and-machine-learning-for-weather-forecasting/"
+    ]
+  },
+  {
+    "id": "microsoft-research-india",
+    "name": "Microsoft Research India",
+    "usesAI": "core",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "Official lab themes are exactly four - Algorithms/Data Science, ML/AI, Systems, and Tech for Emerging Markets - with NO chemistry, materials, physics, molecular, drug-discovery, weather, or genomics (https://www.microsoft.com/en-us/research/lab/microsoft-research-india/).",
+      "Recent publications are systems/ML/NLP (GPU acceleration, CUDA graphs, LLM-as-Judge, contextual bandits); no physical-science papers.",
+      "The 'MSR-IISc AI Seminar Series' that likely motivated the listing is a monthly public talk series, NOT chemistry/materials/physics research output (https://www.microsoft.com/en-us/research/event/msriisc/talks/).",
+      "Microsoft's actual AI for Science org is in the UK/Netherlands/Germany/China (led by Bonnie Kruft); MatterGen, MatterSim, Aurora, ClimaX all originate there - there is no India AI4Science office."
+    ],
+    "claimsVsReality": "MSR India does NO distinct AI-for-science in chemistry/materials/physics; the record's tagging of those domains conflates the IISc-MSR seminar talk series and/or Microsoft's parent AI4Science lab abroad, making the India physical-science claim effectively unfounded.",
+    "recommendedAmbition": {
+      "score": 12,
+      "novelty": 10,
+      "scientificDepth": 8,
+      "scale": 15,
+      "rationale": "A top-tier ML/systems/algorithms lab, but essentially zero physical-science (chemistry/materials/physics) work originates from the India site; the listed science domains are not real India-team output. Scored near-zero for AI-for-science as defined by this map."
+    },
+    "correctedDescription": "A top-tier lab in ML/AI, systems, algorithms and tech-for-emerging-markets; it does not conduct AI-for-science in chemistry, materials or physics - that work belongs to Microsoft's separate AI4Science org in the UK, Netherlands, Germany and China.",
+    "verdict": "drop",
+    "sources": [
+      "https://www.microsoft.com/en-us/research/lab/microsoft-research-india/",
+      "https://www.microsoft.com/en-us/research/event/msriisc/talks/",
+      "https://www.microsoft.com/en-us/research/lab/microsoft-research-ai-for-science/"
+    ]
+  },
+  {
+    "id": "ibm-research-india",
+    "name": "IBM Research India",
+    "usesAI": "applied",
+    "evidenceQuality": "strong",
+    "evidence": [
+      "Science-relevant India work is confined to 'Climate & Sustainability' and is enterprise/applied: Carbon Performance Engine (corporate emissions reporting), GHG monitoring, renewables forecasting - no materials, chemistry, drug discovery or physics (https://research.ibm.com/labs/india).",
+      "Genuine India-authored papers are applied remote-sensing/agriculture: 'Farm-Level Crop Identification for India' (arXiv 2507.02972, off-the-shelf MAE/transformers), soil-nutrient and crop-yield estimation - operational decision-support, not new AI-for-science.",
+      "Weather/climate foundation models Prithvi-EO/Prithvi-WxC are led by IBM US (Yorktown) + NASA + Oak Ridge + Julich; TerraMind geospatial FM is IBM US + ESA + Julich - no India-lab leadership.",
+      "Materials/chemistry AI (MolGX, FM4M, GT4SD, RXN for Chemistry) are IBM Japan/Zurich, no India authorship found."
+    ],
+    "claimsVsReality": "IBM India does NO foundational AI-for-science in materials/chemistry (those are US/Zurich/Japan labs); its climate work is real but applied (agriculture remote sensing, carbon accounting), and the flagship Prithvi/TerraMind models are US/NASA/ESA-led, so the record's materials/climate/chemistry tagging credits parent labs, not Bengaluru.",
+    "recommendedAmbition": {
+      "score": 38,
+      "novelty": 28,
+      "scientificDepth": 28,
+      "scale": 48,
+      "rationale": "Real India-authored applied climate/agriculture AI on Indian datasets (crop ID, yield/soil estimation, GHG accounting) reusing existing architectures, but no India-led foundational materials/chemistry/weather science - those flagship models sit in IBM's US/Zurich/Japan labs. Mostly applied/integration."
+    },
+    "correctedDescription": "Applies AI to climate and agriculture analytics (crop identification, yield/soil estimation, corporate GHG accounting) using satellite and IoT data; it does not lead IBM's materials, chemistry, or geospatial/weather foundation-model science, which sit in IBM's US, Zurich and Japan labs.",
+    "verdict": "demote",
+    "sources": [
+      "https://research.ibm.com/labs/india",
+      "https://arxiv.org/abs/2507.02972",
+      "https://research.ibm.com/topics/materials-discovery"
+    ]
+  },
+  {
+    "id": "galaxeye-space",
+    "name": "GalaxEye Space",
+    "usesAI": "applied",
+    "evidenceQuality": "moderate",
+    "evidence": [
+      "Mission Drishti (~190 kg dual-sensor satellite) launched May 3, 2026 on Falcon 9, multi-source confirmed (https://www.eoportal.org/satellite-missions/galaxeye; https://satnews.com/2026/05/03/galaxeye-successfully-launches-mission-drishti-optosar-satellite/).",
+      "Still in commissioning with no fused imagery released; the prior POEM-4 GLX-SQ payload (Dec 2024) validated SAR signal-chain electronics and onboard compression, NOT end-to-end SAR+optical fusion of real scenes (https://www.indiandefensenews.in/2025/02/galaxeye-successfully-tests-syncfusion.html).",
+      "400+ pre-flight test flights including drone SAR (0.15 m) are the strongest sensor-concept evidence (https://galaxeye.space/technology); AI (co-registration, jitter correction, SAR->optical translation, super-resolution) runs on NVIDIA Jetson Orin edge hardware.",
+      "iDEX defence agreement and IN-SPACe support; ~$10M Series A (Infosys, Speciale, Rainmatter, ideaForge). No academic papers, preprints or confirmed GalaxEye-assigned patents found."
+    ],
+    "claimsVsReality": "GalaxEye crossed a rare, hard milestone (a 190 kg dual-sensor satellite in orbit plus a successful POEM-4 demo), so execution is real and above hype; but the central differentiator - validated fused OptoSAR with onboard AI fusion - remains undemonstrated, with no fused imagery released and no third-party or peer-reviewed validation.",
+    "recommendedAmbition": {
+      "score": 66,
+      "novelty": 60,
+      "scientificDepth": 45,
+      "scale": 52,
+      "rationale": "Execution-proven deep-tech with a genuinely novel multi-sensor SAR+optical integration concept and a satellite actually in orbit, but the headline fused-imaging and onboard-AI claims are still in commissioning and unvalidated by imagery, papers or patents. Solid applied engineering, novelty discounted pending validation."
+    },
+    "correctedDescription": "IIT-Madras-incubated space-tech startup that launched Mission Drishti (May 2026) co-locating X-band SAR and multispectral optical on one platform with Jetson Orin edge compute for AI-assisted fusion; orbital execution and sensor hardware are validated, but the headline fused-OptoSAR product is still in commissioning and unvalidated by imagery, papers or patents.",
+    "verdict": "keep",
+    "sources": [
+      "https://www.eoportal.org/satellite-missions/galaxeye",
+      "https://satnews.com/2026/05/03/galaxeye-successfully-launches-mission-drishti-optosar-satellite/",
+      "https://www.indiandefensenews.in/2025/02/galaxeye-successfully-tests-syncfusion.html",
+      "https://galaxeye.space/technology"
+    ]
+  }
+]

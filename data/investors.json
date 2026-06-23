@@ -1,0 +1,476 @@
+[
+  {
+    "id": "pi-ventures",
+    "name": "pi Ventures",
+    "type": "vc",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "focus": [
+      "drug-discovery",
+      "robotics",
+      "genomics",
+      "physics"
+    ],
+    "description": "India's pioneering early-stage deep-tech and applied-AI fund backing AI-for-science across health diagnostics, life sciences, quantum and spacetech.",
+    "website": "https://www.piventures.in/",
+    "portfolioIds": [
+      "niramai"
+    ],
+    "sources": [
+      "https://www.piventures.in/",
+      "https://analyticsindiamag.com/ai-news-updates/ai-based-healthtech-startup-niramai-raises-6-million-in-series-a-funding/"
+    ],
+    "confidence": 0.92,
+    "ai4science": "Early-stage deep-tech and applied-AI fund backing AI-for-science across health diagnostics, life sciences, quantum and spacetech (e.g. breast-screening ML firm Niramai)."
+  },
+  {
+    "id": "speciale-invest",
+    "name": "Speciale Invest",
+    "type": "vc",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "focus": [
+      "physics",
+      "materials",
+      "chemistry",
+      "drug-discovery",
+      "robotics",
+      "astronomy"
+    ],
+    "description": "Pre-seed/seed deeptech VC investing in hard science, spacetech, quantum, robotics and biosciences built on Indian engineering talent.",
+    "website": "https://www.specialeinvest.com/",
+    "portfolioIds": [],
+    "sources": [
+      "https://www.specialeinvest.com/",
+      "https://yourstory.com/2026/02/peptris-raises-rs-70-crore-in-series-a-co-led-by-ian-alpha-fund-and-speciale-invest"
+    ],
+    "confidence": 0.9,
+    "ai4science": "Pre-seed/seed deeptech VC investing in hard science - spacetech, quantum, robotics and biosciences - built on Indian engineering talent (e.g. drug-discovery ML startup Peptris)."
+  },
+  {
+    "id": "endiya-partners",
+    "name": "Endiya Partners",
+    "type": "vc",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "lat": 17.385,
+    "lng": 78.4867,
+    "focus": [
+      "drug-discovery",
+      "genomics",
+      "robotics"
+    ],
+    "description": "Seed-stage co-founder VC focused on AI, deeptech and AI-driven medical diagnostics including pathology and regenerative therapies.",
+    "website": "https://www.endiya.com/",
+    "portfolioIds": [],
+    "sources": [
+      "https://www.endiya.com/",
+      "https://inc42.com/features/how-endiya-partners-sharpened-its-ai-deeptech-thesis-over-the-past-decade/"
+    ],
+    "confidence": 0.88,
+    "ai4science": "Seed-stage co-founder VC focused on AI, deeptech and AI-driven medical diagnostics, including computational pathology and regenerative therapies."
+  },
+  {
+    "id": "bharat-innovation-fund",
+    "name": "Bharat Innovation Fund",
+    "type": "vc",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "lat": 23.0225,
+    "lng": 72.5714,
+    "focus": [
+      "drug-discovery",
+      "agriculture",
+      "climate",
+      "materials"
+    ],
+    "description": "SEBI Category-I deeptech VC (under CIIE.CO at IIM Ahmedabad) funding IP-led startups in healthcare, agriculture, energy and emerging science.",
+    "website": "https://bharat.fund/",
+    "portfolioIds": [],
+    "sources": [
+      "https://www.iima.ac.in/news/iim-ahmedabad-incubator-marks-first-close-100-mn-deep-tech-vc-fund",
+      "https://yourstory.com/2021/08/bharat-innovation-fund-deeptech-startups"
+    ],
+    "confidence": 0.8,
+    "ai4science": "SEBI Category-I deeptech VC (at CIIE.CO, IIM Ahmedabad) funding IP-led startups across healthcare, agriculture, energy and emerging science."
+  },
+  {
+    "id": "3one4-capital",
+    "name": "3one4 Capital",
+    "type": "vc",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "focus": [
+      "robotics",
+      "materials",
+      "chemistry"
+    ],
+    "description": "Early-stage VC with a deeptech sleeve spanning advanced manufacturing, semiconductors, specialty chemistry and AI-enabled health.",
+    "website": "https://www.3one4capital.com/",
+    "portfolioIds": [],
+    "sources": [
+      "https://www.3one4capital.com/",
+      "https://www.crunchbase.com/organization/3one4"
+    ],
+    "confidence": 0.78,
+    "ai4science": "Early-stage VC whose deeptech sleeve spans advanced manufacturing, semiconductors, specialty chemistry and AI-enabled health (e.g. antibiotics developer Bugworks)."
+  },
+  {
+    "id": "peak-xv-partners",
+    "name": "Peak XV Partners",
+    "type": "vc",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "focus": [
+      "drug-discovery",
+      "robotics",
+      "physics",
+      "astronomy"
+    ],
+    "description": "Leading multi-stage VC (formerly Sequoia India) backing AI-for-science and deeptech including medical AI, semiconductors and spacetech.",
+    "website": "https://www.peakxv.com",
+    "portfolioIds": [
+      "qure-ai"
+    ],
+    "sources": [
+      "https://www.peakxv.com",
+      "https://www.qure.ai/us/news-press-coverages/qure-ai-raises-million-from-sequoia-india"
+    ],
+    "confidence": 0.9,
+    "ai4science": "Multi-stage VC (formerly Sequoia India) backing AI-for-science and deeptech including medical imaging AI, semiconductors and spacetech (e.g. Qure.ai)."
+  },
+  {
+    "id": "accel-india",
+    "name": "Accel India",
+    "type": "vc",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "focus": [
+      "drug-discovery",
+      "genomics",
+      "robotics"
+    ],
+    "description": "Major early-stage VC running the Accel Atoms AI program and a top backer of Bengaluru computer-vision and AI diagnostics startups.",
+    "website": "https://www.accel.com",
+    "portfolioIds": [],
+    "sources": [
+      "https://techcrunch.com/2025/11/24/google-teams-up-with-accel-to-hunt-for-indias-next-ai-breakouts/",
+      "https://inc42.com/buzz/sigtuple-raises-19-mn-in-series-b-funding-led-by-accel-and-idg-ventures/"
+    ],
+    "confidence": 0.85,
+    "ai4science": "Early-stage VC running the Accel Atoms AI program and a top backer of Bengaluru computer-vision and AI-diagnostics startups."
+  },
+  {
+    "id": "lightspeed-india",
+    "name": "Lightspeed India Partners",
+    "type": "vc",
+    "city": "Delhi",
+    "state": "Delhi",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "focus": [
+      "drug-discovery",
+      "robotics"
+    ],
+    "description": "Multi-stage investor treating AI as a core thesis, backing healthtech and AI companies including medical imaging in India.",
+    "website": "https://lsvp.com/companies-india/",
+    "portfolioIds": [
+      "qure-ai"
+    ],
+    "sources": [
+      "https://lsvp.com/stories/why-lightspeed-backed-qure-in-healthcareai/",
+      "https://www.business-standard.com/companies/start-ups/ai-healthcare-firm-qure-ai-completes-65-mn-series-d-funding-round-124092501368_1.html"
+    ],
+    "confidence": 0.9,
+    "ai4science": "Multi-stage investor treating AI as a core thesis, backing healthtech and AI companies including medical imaging in India (e.g. Qure.ai)."
+  },
+  {
+    "id": "chiratae-ventures",
+    "name": "Chiratae Ventures",
+    "type": "vc",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "focus": [
+      "agriculture",
+      "drug-discovery",
+      "robotics",
+      "climate",
+      "astronomy"
+    ],
+    "description": "Tech VC (formerly IDG Ventures India) with $300M+ across deeptech firms in AI, climate, medical devices, robotics and spacetech.",
+    "website": "https://www.chiratae.com/",
+    "portfolioIds": [
+      "cropin"
+    ],
+    "sources": [
+      "https://www.chiratae.com/cropin-technology-raises-8-million-from-chiratae-ventures-gates-foundation/",
+      "https://en.wikipedia.org/wiki/Chiratae_Ventures"
+    ],
+    "confidence": 0.88,
+    "ai4science": "Tech VC (formerly IDG Ventures India) deploying across deeptech in AI, climate, medical devices, robotics and spacetech (e.g. agri-AI firm Cropin)."
+  },
+  {
+    "id": "ankur-capital",
+    "name": "Ankur Capital",
+    "type": "vc",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "focus": [
+      "agriculture",
+      "drug-discovery",
+      "climate",
+      "materials"
+    ],
+    "description": "Early-stage VC investing in deep science, agritech and hard tech addressing emerging-market challenges across AI/ML, food and health.",
+    "website": "https://www.ankurcapital.com/",
+    "portfolioIds": [
+      "cropin",
+      "niramai"
+    ],
+    "sources": [
+      "https://www.ankurcapital.com/",
+      "https://www.bwdisrupt.com/article/ankur-capital-to-secure-rs-1200-cr-for-fund-iii-eyes-deep-tech-investments-530214"
+    ],
+    "confidence": 0.86,
+    "ai4science": "Early-stage VC investing in deep science, agritech and hard tech for emerging-market challenges across AI/ML, food and health (e.g. Cropin, Niramai)."
+  },
+  {
+    "id": "mela-ventures",
+    "name": "Mela Ventures",
+    "type": "vc",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "focus": [
+      "earth-science",
+      "astronomy",
+      "robotics",
+      "agriculture",
+      "physics"
+    ],
+    "description": "B2B deeptech VC founded by Mindtree co-founders backing earth-observation satellites, semiconductors, agri-drones and AI imaging.",
+    "website": "https://melaventures.in/",
+    "portfolioIds": [],
+    "sources": [
+      "https://melaventures.in/portfolio-companies/",
+      "https://inc42.com/company/mela-ventures/"
+    ],
+    "confidence": 0.88,
+    "ai4science": "B2B deeptech VC founded by Mindtree co-founders backing earth-observation satellites, semiconductors, agri-drones and AI imaging (e.g. GalaxEye Space)."
+  },
+  {
+    "id": "ivycap-ventures",
+    "name": "IvyCap Ventures",
+    "type": "vc",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "focus": [
+      "astronomy",
+      "physics",
+      "robotics",
+      "neuroscience"
+    ],
+    "description": "Alumni-anchored VC with a dedicated deeptech thesis covering AI/ML, semiconductors, spacetech and cybersecurity.",
+    "website": "https://www.ivycapventures.com/",
+    "portfolioIds": [
+      "brainsight-ai"
+    ],
+    "sources": [
+      "https://www.ivycapventures.com/",
+      "https://inc42.com/features/ivycap-decade-investing-startups-thesis-exits/"
+    ],
+    "confidence": 0.82,
+    "ai4science": "Alumni-anchored VC with a deeptech thesis covering AI/ML, semiconductors, spacetech and cybersecurity (e.g. clinical-neuroscience startup BrainSightAI)."
+  },
+  {
+    "id": "blume-ventures",
+    "name": "Blume Ventures",
+    "type": "vc",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "focus": [
+      "robotics",
+      "earth-science",
+      "drug-discovery",
+      "physics"
+    ],
+    "description": "Prominent early-stage Indian VC with a growing deeptech and frontier-tech portfolio spanning robotics, spacetech and AI.",
+    "website": "https://blume.vc/",
+    "portfolioIds": [],
+    "sources": [
+      "https://blume.vc/",
+      "https://www.business-standard.com/companies/start-ups/ai-autonomous-robotics-firm-ati-motors-raises-20-mn-in-series-b-funding-125012201137_1.html"
+    ],
+    "confidence": 0.82,
+    "ai4science": "Early-stage VC with a growing deeptech and frontier-tech portfolio spanning robotics, spacetech and AI."
+  },
+  {
+    "id": "birac",
+    "name": "Biotechnology Industry Research Assistance Council (BIRAC)",
+    "type": "government",
+    "city": "Delhi",
+    "state": "Delhi",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "focus": [
+      "drug-discovery",
+      "genomics",
+      "agriculture",
+      "materials"
+    ],
+    "description": "Government interface agency (under the Dept of Biotechnology) providing grants and risk capital to biotech startups in drug discovery, diagnostics and synthetic biology.",
+    "website": "https://birac.nic.in/",
+    "portfolioIds": [],
+    "sources": [
+      "https://birac.nic.in/",
+      "https://dbtindia.gov.in/autonomousinstitutespsus/biotechnology-industry-research-assistance-council-birac"
+    ],
+    "confidence": 0.95,
+    "ai4science": "Government interface agency (under the Dept of Biotechnology) providing grants and risk capital to biotech startups in drug discovery, diagnostics and synthetic biology."
+  },
+  {
+    "id": "dst-india",
+    "name": "Department of Science & Technology (DST)",
+    "type": "government",
+    "city": "Delhi",
+    "state": "Delhi",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "focus": [
+      "physics",
+      "chemistry",
+      "materials",
+      "earth-science",
+      "math",
+      "astronomy",
+      "robotics"
+    ],
+    "description": "India's principal nodal department for funding scientific R&D and deeptech innovation via extramural grants, NM-ICPS technology hubs and the NIDHI incubator program.",
+    "website": "https://dst.gov.in/",
+    "portfolioIds": [],
+    "sources": [
+      "https://dst.gov.in/",
+      "https://dst.gov.in/about-us/mandate"
+    ],
+    "confidence": 0.92,
+    "ai4science": "India's principal department funding scientific R&D and deeptech via extramural grants, NM-ICPS technology hubs and the NIDHI incubator program (e.g. GenomeIndia, ARTPARK)."
+  },
+  {
+    "id": "c-camp",
+    "name": "Centre for Cellular and Molecular Platforms (C-CAMP)",
+    "type": "accelerator",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "focus": [
+      "drug-discovery",
+      "genomics",
+      "agriculture",
+      "materials"
+    ],
+    "description": "DBT-supported life-sciences bioincubator providing seed funding, lab infrastructure and accelerator programs to biotech and deep-science startups.",
+    "website": "https://www.ccamp.res.in/",
+    "portfolioIds": [],
+    "sources": [
+      "https://www.ccamp.res.in/incubation",
+      "https://www.ccamp.res.in/c-camp-biotech-innovations-come-age-celebrating-fund-raise-70mn-usd-q1-2022-23"
+    ],
+    "confidence": 0.91,
+    "ai4science": "DBT-supported life-sciences bioincubator providing seed funding, lab infrastructure and accelerator programs to biotech and deep-science startups."
+  },
+  {
+    "id": "social-alpha",
+    "name": "Social Alpha",
+    "type": "accelerator",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "focus": [
+      "climate",
+      "agriculture",
+      "earth-science",
+      "drug-discovery"
+    ],
+    "description": "Tata Trusts-backed non-profit venture-development platform incubating deep-science and deeptech startups in agriculture, climate, health and clean energy.",
+    "website": "https://www.socialalpha.org/",
+    "portfolioIds": [],
+    "sources": [
+      "https://www.socialalpha.org/",
+      "https://www.business-standard.com/companies/start-ups/traditional-vc-model-not-enough-for-deep-science-social-alpha-founder-125031900611_1.html"
+    ],
+    "confidence": 0.88,
+    "ai4science": "Tata Trusts-backed nonprofit venture-development platform incubating deep-science and deeptech startups in agriculture, climate, health and clean energy."
+  },
+  {
+    "id": "indian-angel-network",
+    "name": "Indian Angel Network",
+    "type": "angel-network",
+    "city": "Delhi",
+    "state": "Delhi",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "focus": [
+      "drug-discovery",
+      "genomics",
+      "robotics",
+      "neuroscience"
+    ],
+    "description": "India's largest angel network, whose IAN Alpha Fund and BioAngels life-sciences vertical back biotech, deeptech and healthtech startups.",
+    "website": "https://iangroup.vc/",
+    "portfolioIds": [
+      "brainsight-ai"
+    ],
+    "sources": [
+      "https://iangroup.vc/about-us/",
+      "https://iangroup.vc/2025/01/08/ian-alpha-fund-leads-us-5mn-investment-round-in-brainsight-ai/"
+    ],
+    "confidence": 0.85,
+    "ai4science": "India's largest angel network, whose IAN Alpha Fund and BioAngels vertical back biotech, deeptech and healthtech startups (e.g. BrainSightAI, Peptris)."
+  },
+  {
+    "id": "axilor-ventures",
+    "name": "Axilor Ventures",
+    "type": "vc",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "focus": [
+      "genomics",
+      "drug-discovery",
+      "agriculture"
+    ],
+    "description": "Early-stage Indian venture fund and accelerator with healthcare and deep-tech investments, including AI-enabled diagnostics companies.",
+    "ai4science": "Axilor's relevant thesis is not AI-for-science exclusively, but it has backed Indian startups where learned models are central to biomedical diagnostics.",
+    "website": "https://www.axilor.com/",
+    "portfolioIds": [],
+    "sources": [
+      "https://www.axilor.com/",
+      "https://www.axilor.com/portfolio/",
+      "https://sigtuple.com/"
+    ],
+    "confidence": 0.63,
+    "lastVerified": "2026-06-22"
+  }
+]
