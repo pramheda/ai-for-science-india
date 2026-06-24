@@ -70,6 +70,21 @@ export default function DetailPanel({
               ? ` · est. ${selected.data.founded}`
               : ""}
           </div>
+          {d.website && (
+            <a
+              href={d.website}
+              target="_blank"
+              rel="noreferrer"
+              className="focus-ring mt-2 inline-flex max-w-full items-center gap-1 rounded-sm text-[13px] font-medium text-accent hover:underline"
+            >
+              <span className="truncate">
+                {d.website.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+              </span>
+              <span aria-hidden className="shrink-0 text-[11px]">
+                ↗
+              </span>
+            </a>
+          )}
         </div>
         <button
           onClick={onClose}
@@ -185,34 +200,29 @@ export default function DetailPanel({
             </Field>
           )}
 
-          <Field label="Sources">
-            <ul className="space-y-1">
-              {d.website && (
-                <li className="truncate">
-                  <a
-                    href={d.website}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-[13px] text-accent hover:underline"
-                  >
-                    {d.website.replace(/^https?:\/\//, "")}
-                  </a>
-                </li>
-              )}
-              {(d.sources ?? []).map((s) => (
-                <li key={s} className="truncate">
-                  <a
-                    href={s}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-[13px] text-ink-secondary hover:text-accent hover:underline"
-                  >
-                    {s.replace(/^https?:\/\//, "")}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </Field>
+          {(() => {
+            const extra = (d.sources ?? []).filter(
+              (s) => s.replace(/\/$/, "") !== (d.website ?? "").replace(/\/$/, "")
+            );
+            return extra.length > 0 ? (
+              <Field label="Sources">
+                <ul className="space-y-1">
+                  {extra.map((s) => (
+                    <li key={s} className="truncate">
+                      <a
+                        href={s}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-[13px] text-ink-secondary hover:text-accent hover:underline"
+                      >
+                        {s.replace(/^https?:\/\//, "")}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </Field>
+            ) : null;
+          })()}
         </div>
 
         <div className="mt-4 flex items-center justify-between border-t border-border pt-4">

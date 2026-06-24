@@ -69,7 +69,8 @@ export const ORG_RECORD_SHAPE = `{
   "name": str, "type": "company"|"startup"|"academic"|"govt-lab"|"nonprofit",
   "domains": [one or more of ${JSON.stringify(DOMAINS)}],
   "city": str, "state": str, "lat": number, "lng": number,
-  "founded": number|null, "website": str,
+  "founded": number|null,
+  "website": str (REQUIRED — the official homepage URL, full "https://…", the canonical site a visitor would click through to; not a news article or social profile),
   "description": str (tight, accurate, no marketing language),
   "ai4science": str (1-2 plain sentences naming the SPECIFIC AI/ML approach AND the scientific application — the 'why is this AI-for-science' explainer; no hype; be honest if the AI is marginal),
   "ambition": {"score": int (VISION/dream size), "evidence": int (MATURITY/proof), "novelty": int, "scientificDepth": int, "scale": int, "rationale": str},
@@ -83,7 +84,7 @@ export const INVESTOR_RECORD_SHAPE = `{
   "city": str, "state": str, "lat": number, "lng": number,
   "focus": [domains...], "description": str,
   "ai4science": str (1 plain sentence: the AI-for-science funding thesis — what scientific AI work they back in India; no hype),
-  "website": str,
+  "website": str (REQUIRED — the official homepage URL, full "https://…", the canonical site a visitor would click through to),
   "portfolioIds": [], "sources": [url, ...], "confidence": 0.0-1.0
 }`;
 
