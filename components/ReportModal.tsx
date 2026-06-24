@@ -56,7 +56,7 @@ export default function ReportModal({ target, onClose }: Props) {
       onClick={onClose}
     >
       <div
-        className="w-full max-w-md rounded-md border border-border bg-surface p-6 shadow-float"
+        className="max-h-[90dvh] w-full max-w-md overflow-y-auto rounded-md border border-border bg-surface p-5 shadow-float sm:p-6"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="mb-4 flex items-start justify-between">

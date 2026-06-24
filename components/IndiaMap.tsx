@@ -269,7 +269,7 @@ export default function IndiaMap({ points, selectedId, onSelect }: Props) {
           Reset
         </button>
       )}
-      <div className="mono pointer-events-none absolute bottom-6 right-6 rounded-sm bg-surface/80 px-1.5 py-0.5 text-[10px] text-ink-muted">
+      <div className="mono pointer-events-none absolute bottom-6 right-6 hidden rounded-sm bg-surface/80 px-1.5 py-0.5 text-[10px] text-ink-muted md:block">
         {pos.zoom.toFixed(1)}× · scroll or pinch to zoom
       </div>
     </div>

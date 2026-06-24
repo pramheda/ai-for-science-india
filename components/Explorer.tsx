@@ -47,6 +47,8 @@ export default function Explorer({ orgs, investors, generatedAt }: Props) {
   const [reportFor, setReportFor] = useState<
     { id: string; name: string; kind: "org" | "investor" } | null | "new"
   >(null);
+  // Mobile-only: which pane is showing (desktop shows both side-by-side).
+  const [mobileView, setMobileView] = useState<"map" | "list">("map");
 
   const orgsById = useMemo(() => new Map(orgs.map((o) => [o.id, o])), [orgs]);
   const investorsById = useMemo(
@@ -151,14 +153,20 @@ export default function Explorer({ orgs, investors, generatedAt }: Props) {
       })
     : "—";
 
+  // On mobile, picking an item from the list should reveal the map context too,
+  // but the detail sheet covers the screen anyway, so just select.
+  const select = (id: string) => setSelectedId(id);
+
   return (
-    <div className="flex h-screen flex-col bg-bg">
-      <header className="flex items-center justify-between gap-4 border-b border-border px-6 py-4">
+    <div className="flex h-[100dvh] flex-col bg-bg">
+      <header className="flex items-center justify-between gap-3 border-b border-border px-4 py-3 sm:px-6 sm:py-4">
         <div className="min-w-0">
-          <h1 className="font-serif text-[26px] font-semibold leading-none text-ink">
+          <h1 className="font-serif text-[19px] font-semibold leading-none text-ink sm:text-[26px]">
             AI for Science <span className="text-ink-muted">·</span> India
           </h1>
-          <p className="mt-1.5 text-[13px] text-ink-secondary">Living landscape</p>
+          <p className="mt-1.5 text-[12px] text-ink-secondary sm:text-[13px]">
+            Living landscape
+          </p>
         </div>
         <div className="flex shrink-0 items-center gap-4">
           <span className="mono hidden text-[11px] text-ink-muted sm:block">
@@ -166,25 +174,43 @@ export default function Explorer({ orgs, investors, generatedAt }: Props) {
           </span>
           <button
             onClick={() => setReportFor("new")}
-            className="focus-ring h-9 rounded-sm bg-accent px-4 text-[13px] font-medium text-white transition-colors duration-[120ms] hover:bg-accent-hover"
+            className="focus-ring h-9 rounded-sm bg-accent px-3 text-[13px] font-medium text-white transition-colors duration-[120ms] hover:bg-accent-hover sm:px-4"
           >
-            Add / report
+            Add <span className="hidden sm:inline">/ report</span>
           </button>
         </div>
       </header>
 
+      {/* Mobile Map / List switch */}
+      <div className="flex shrink-0 gap-1 border-b border-border p-2 md:hidden">
+        <Seg label="Map" active={mobileView === "map"} onClick={() => setMobileView("map")} />
+        <Seg
+          label={`List · ${items.length}`}
+          active={mobileView === "list"}
+          onClick={() => setMobileView("list")}
+        />
+      </div>
+
       <div className="flex min-h-0 flex-1">
-        <aside className="hidden w-[280px] shrink-0 border-r border-border md:block">
+        <aside
+          className={`${
+            mobileView === "list" ? "flex" : "hidden"
+          } min-h-0 w-full shrink-0 flex-col border-r border-border md:flex md:w-[280px]`}
+        >
           <Sidebar
             filters={filters}
             onChange={patch}
             items={items}
             selectedId={selectedId}
-            onSelect={setSelectedId}
+            onSelect={select}
           />
         </aside>
 
-        <main className="relative min-w-0 flex-1 bg-surface-sunken p-3">
+        <main
+          className={`${
+            mobileView === "map" ? "block" : "hidden"
+          } relative min-w-0 flex-1 bg-surface-sunken p-2 sm:p-3 md:block`}
+        >
           <div className="h-full w-full overflow-hidden rounded-lg border border-border bg-bg">
             <IndiaMap points={points} selectedId={selectedId} onSelect={setSelectedId} />
           </div>
@@ -200,6 +226,7 @@ export default function Explorer({ orgs, investors, generatedAt }: Props) {
           />
         </main>
 
+        {/* Desktop detail panel */}
         {selected && (
           <aside className="hidden w-[360px] shrink-0 border-l border-border lg:block">
             <DetailPanel
@@ -220,6 +247,26 @@ export default function Explorer({ orgs, investors, generatedAt }: Props) {
         )}
       </div>
 
+      {/* Mobile / tablet full-screen detail sheet */}
+      {selected && (
+        <div className="fixed inset-0 z-40 bg-surface lg:hidden">
+          <DetailPanel
+            selected={selected}
+            orgsById={orgsById}
+            investorsById={investorsById}
+            onClose={() => setSelectedId(null)}
+            onSelect={setSelectedId}
+            onReport={() =>
+              setReportFor({
+                id: selected.data.id,
+                name: selected.data.name,
+                kind: selected.kind,
+              })
+            }
+          />
+        </div>
+      )}
+
       {reportFor !== null && (
         <ReportModal
           target={reportFor === "new" ? null : reportFor}
@@ -230,7 +277,30 @@ export default function Explorer({ orgs, investors, generatedAt }: Props) {
   );
 }
 
-function Legend({
+function Seg({
+  label,
+  active,
+  onClick,
+}: {
+  label: string;
+  active: boolean;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      onClick={onClick}
+      className={`focus-ring h-9 flex-1 rounded-sm text-[13px] font-medium transition-colors duration-[120ms] ${
+        active
+          ? "bg-accent-wash text-accent"
+          : "text-ink-secondary hover:bg-surface-sunken"
+      }`}
+    >
+      {label}
+    </button>
+  );
+}
+
+function LegendContent({
   active,
   onToggle,
 }: {
@@ -239,18 +309,7 @@ function Legend({
 }) {
   const any = active.length > 0;
   return (
-    <div className="absolute bottom-6 left-6 rounded-md border border-border bg-surface p-3 shadow-float">
-      <div className="mb-2 flex items-center justify-between gap-4">
-        <span className="section-label">Domains</span>
-        {any && (
-          <button
-            onClick={() => active.forEach(onToggle)}
-            className="text-[10px] text-accent hover:underline"
-          >
-            clear
-          </button>
-        )}
-      </div>
+    <>
       <div className="grid grid-cols-2 gap-x-3 gap-y-0.5">
         {ALL_DOMAINS.map((d) => {
           const on = active.includes(d);
@@ -259,7 +318,7 @@ function Legend({
             <button
               key={d}
               onClick={() => onToggle(d)}
-              className={`focus-ring flex items-center gap-1.5 rounded-sm px-1 py-0.5 text-[11px] transition-opacity duration-[120ms] hover:bg-surface-sunken ${
+              className={`focus-ring flex items-center gap-1.5 rounded-sm px-1 py-1 text-[11px] transition-opacity duration-[120ms] hover:bg-surface-sunken ${
                 dim ? "opacity-40" : ""
               } ${on ? "text-ink" : "text-ink-secondary"}`}
             >
@@ -286,6 +345,78 @@ function Legend({
           Investor
         </span>
       </div>
-    </div>
+    </>
+  );
+}
+
+function Legend({
+  active,
+  onToggle,
+}: {
+  active: (typeof ALL_DOMAINS)[number][];
+  onToggle: (d: (typeof ALL_DOMAINS)[number]) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const any = active.length > 0;
+
+  return (
+    <>
+      {/* Desktop: always-open legend, bottom-left */}
+      <div className="absolute bottom-6 left-6 hidden w-[230px] rounded-md border border-border bg-surface p-3 shadow-float md:block">
+        <div className="mb-2 flex items-center justify-between gap-4">
+          <span className="section-label">Domains</span>
+          {any && (
+            <button
+              onClick={() => active.forEach(onToggle)}
+              className="text-[10px] text-accent hover:underline"
+            >
+              clear
+            </button>
+          )}
+        </div>
+        <LegendContent active={active} onToggle={onToggle} />
+      </div>
+
+      {/* Mobile: collapsible legend, anchored bottom */}
+      <div className="absolute inset-x-2 bottom-2 md:hidden">
+        <div className="overflow-hidden rounded-md border border-border bg-surface shadow-float">
+          <button
+            onClick={() => setOpen((o) => !o)}
+            className="focus-ring flex w-full items-center justify-between px-3 py-2"
+          >
+            <span className="section-label">
+              Domains{any ? ` · ${active.length} on` : ""}
+            </span>
+            <span className="flex items-center gap-2">
+              {any && (
+                <span
+                  role="button"
+                  tabIndex={0}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    active.forEach(onToggle);
+                  }}
+                  className="text-[10px] text-accent hover:underline"
+                >
+                  clear
+                </span>
+              )}
+              <span
+                className={`text-ink-muted transition-transform duration-150 ${
+                  open ? "rotate-180" : ""
+                }`}
+              >
+                ▾
+              </span>
+            </span>
+          </button>
+          {open && (
+            <div className="border-t border-border px-3 pb-3 pt-2">
+              <LegendContent active={active} onToggle={onToggle} />
+            </div>
+          )}
+        </div>
+      </div>
+    </>
   );
 }
